@@ -294,15 +294,15 @@
   .chip-row{
     display:flex;
     flex-wrap:wrap;
-    gap:10px;
-    margin-top:22px;
+    gap:12px;
+    margin-top:30px;
   }
   .chip{
-    font-size:0.8rem;
+    font-size:0.86rem;
     font-weight:500;
     color:var(--sky-deep);
     background:rgba(43,58,85,0.08);
-    padding:7px 16px;
+    padding:9px 20px;
     border-radius:999px;
   }
 
@@ -494,19 +494,19 @@
   .event-grid{
     display:grid;
     grid-template-columns:repeat(3,1fr);
-    gap:22px;
-    margin-top:32px;
+    gap:30px;
+    margin-top:44px;
   }
   .event-card{
     background:var(--white);
-    border-radius:16px;
+    border-radius:20px;
     overflow:hidden;
     border:1px solid rgba(0,0,0,0.05);
     display:flex;
     flex-direction:column;
   }
   .event-card .event-thumb{
-    height:120px;
+    height:200px;
     background:linear-gradient(135deg, var(--sky-mid), var(--sky-deep));
     display:flex;
     align-items:center;
@@ -524,7 +524,7 @@
     display:block;
   }
   .event-card .event-body{
-    padding:20px 22px 24px;
+    padding:28px 28px 30px;
     flex:1;
     display:flex;
     flex-direction:column;
@@ -538,18 +538,18 @@
     margin-bottom:8px;
   }
   .event-card h3{
-    font-size:1.02rem;
-    margin-bottom:8px;
+    font-size:1.2rem;
+    margin-bottom:10px;
     color:var(--ink);
   }
   .event-card p{
-    font-size:0.92rem;
-    margin-bottom:16px;
+    font-size:0.98rem;
+    margin-bottom:18px;
     max-width:none;
   }
   .event-card .event-link{
     margin-top:auto;
-    font-size:0.86rem;
+    font-size:0.92rem;
     font-weight:500;
     color:var(--sky-deep);
   }
@@ -561,25 +561,25 @@
 
   /* ---------- NEWSLETTER-BOX ---------- */
   .newsletter-box{
-    margin-top:48px;
+    margin-top:60px;
     background:var(--paper-dim);
-    border-radius:18px;
-    padding:32px 34px;
+    border-radius:22px;
+    padding:42px 44px;
     display:flex;
     align-items:center;
     justify-content:space-between;
-    gap:28px;
+    gap:32px;
     flex-wrap:wrap;
   }
   .newsletter-text h3{
-    font-size:1.05rem;
-    margin-bottom:6px;
+    font-size:1.2rem;
+    margin-bottom:8px;
     color:var(--ink);
   }
   .newsletter-text p{
-    font-size:0.92rem;
+    font-size:0.98rem;
     margin:0;
-    max-width:420px;
+    max-width:440px;
   }
   .newsletter-form{
     display:flex;
@@ -767,7 +767,7 @@
   </section>
 
   <!-- ENTDECKEN: VERANSTALTUNGEN, FLYER, INITIATIVEN, KULTUR -->
-  <section class="tight" id="entdecken">
+  <section id="entdecken">
     <div class="container fade-in">
       <div class="eyebrow-mark">Entdecken</div>
       <h2>Veranstaltungen, Kultur &amp; Initiativen</h2>
@@ -781,7 +781,9 @@
       <div class="event-grid" id="eventGrid">
         <!-- Wird automatisch aus events.json befüllt, siehe Script am Seitenende -->
         <div class="event-card">
-          <div class="event-thumb"><img src="assets/20260920_eidg_dank_buss_bettag.png" alt="Eidgenössischer Dank-, Buss- und Bettag – Flyer"></div>
+          <a href="assets/20260920_eidg_dank_buss_bettag.png" target="_blank" rel="noopener">
+            <div class="event-thumb"><img src="assets/20260920_eidg_dank_buss_bettag.png" alt="Eidgenössischer Dank-, Buss- und Bettag – Flyer"></div>
+          </a>
           <div class="event-body">
             <div class="event-date">20. September 2026 · 15.00 Uhr</div>
             <h3>Eidgenössischer Dank-, Buss- und Bettag</h3>
@@ -989,7 +991,7 @@
       const sorted = [...events].sort((a, b) => new Date(a.date) - new Date(b.date));
       grid.innerHTML = sorted.map(ev => `
         <div class="event-card">
-          <div class="event-thumb">${ev.image ? `<img src="${ev.image}" alt="${ev.title}">` : 'Bild'}</div>
+          <div class="event-thumb">${ev.image ? `<a href="${ev.link || ev.image}" target="_blank" rel="noopener"><img src="${ev.image}" alt="${ev.title}"></a>` : 'Bild'}</div>
           <div class="event-body">
             <div class="event-date">${ev.dateLabel || ''}</div>
             <h3>${ev.title}</h3>
