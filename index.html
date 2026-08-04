@@ -508,7 +508,7 @@
   /* ---------- AKTUELLES / EVENTS ---------- */
   .event-grid{
     display:grid;
-    grid-template-columns:repeat(3,1fr);
+    grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
     gap:30px;
     margin-top:44px;
   }
@@ -661,12 +661,6 @@
     .newsletter-box{padding:26px 24px;}
     .newsletter-form{width:100%;}
     .newsletter-form input[type="email"]{flex:1;}
-  }
-  @media (max-width:900px){
-    .event-grid{grid-template-columns:1fr 1fr;}
-  }
-  @media (max-width:640px){
-    .event-grid{grid-template-columns:1fr;}
   }
 
   /* ---------- KONTAKTFORMULAR ---------- */
@@ -850,7 +844,7 @@
           </div>
         </div>
       </div>
-      <div class="event-more"><a class="btn btn-primary" style="background:var(--ochre); color:white;" href="#">Alle Veranstaltungen ansehen</a></div>
+      <div class="event-more"><button type="button" id="showAllEvents" class="btn btn-primary" style="background:var(--ochre); color:white; border:none; cursor:pointer;">Alle Veranstaltungen ansehen</button></div>
 
       <!-- ---------- NEWSLETTER-ANMELDUNG FÜR VERANSTALTUNGEN ---------- -->
       <!--
@@ -1082,17 +1076,27 @@
 
   // Filter-Chips: klick filtert die Liste nach Kategorie
   const chipRow = document.getElementById('chipRow');
-  chipRow.addEventListener('click', (e) => {
-    const chip = e.target.closest('.chip');
-    if (!chip) return;
-    chipRow.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
-    chip.classList.add('active');
-    const category = chip.dataset.category;
+
+  function setActiveCategory(category){
+    chipRow.querySelectorAll('.chip').forEach(c => {
+      c.classList.toggle('active', c.dataset.category === category);
+    });
     if (category === 'alle'){
       renderEvents(allEvents);
     } else {
       renderEvents(allEvents.filter(ev => ev.category === category));
     }
+  }
+
+  chipRow.addEventListener('click', (e) => {
+    const chip = e.target.closest('.chip');
+    if (!chip) return;
+    setActiveCategory(chip.dataset.category);
+  });
+
+  // "Alle Veranstaltungen ansehen": setzt den Filter zurück, ohne die Seite zu verlassen
+  document.getElementById('showAllEvents').addEventListener('click', () => {
+    setActiveCategory('alle');
   });
 
   // Lightbox: Klick auf ein Event-Bild öffnet es vergrössert.
