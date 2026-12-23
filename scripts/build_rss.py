@@ -46,7 +46,7 @@ def rss(events):
       <link>{escape(e.get('link') or SITE + '/veranstaltungen.html')}</link>
       <guid isPermaLink="false">{escape(e['id'])}</guid>
       <pubDate>{rfc(e['published'])}</pubDate>
-      <description>{escape(when(e) + '. ' + e.get('summary', ''))}</description>
+      <description>{escape(when(e) + '. ' + e.get('summary', '') + (f" Veranstalter: {e['host']}." if e.get('host') else ''))}</description>
     </item>""" for e in sorted(events, key=lambda e: e["published"], reverse=True))
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
@@ -131,7 +131,7 @@ END:VTIMEZONE""".split("\n")
                 lines += [f"DTSTART;VALUE=DATE:{day}", f"DTEND;VALUE=DATE:{last:%Y%m%d}"]
             if rule:
                 lines.append("RRULE:" + rule)
-            lines += ["SUMMARY:" + text(e["title"]), "DESCRIPTION:" + text(e.get("summary", ""))]
+            lines += ["SUMMARY:" + text(e["title"]), "DESCRIPTION:" + text(e.get("summary", "") + (f"\nVeranstalter: {e['host']}" if e.get("host") else ""))]
             if e.get("place"):
                 lines.append("LOCATION:" + text(e["place"]))
             if e.get("link"):

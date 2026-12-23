@@ -12,7 +12,8 @@
     "linkLabel": "Zu OPENSKY-ZUG",
     "except": [
       "2027-01-11"
-    ]
+    ],
+    "host": "OPENSKY-ZUG"
   },
   {
     "id": "aegeri-gebet",
@@ -48,7 +49,8 @@
     "place": "Viva Kirche Zug, Beim Bahnhof 5, Steinhausen",
     "summary": "Gemeinsam ins neue Jahr starten.",
     "link": "https://vivakirche-zug.ch/",
-    "linkLabel": "Zur Viva Kirche"
+    "linkLabel": "Zur Viva Kirche",
+    "host": "Viva Kirche Zug"
   },
   {
     "id": "neujahrsapero-2027",
@@ -60,7 +62,8 @@
     "place": "Brügli am Zugersee",
     "summary": "Feuer, Suppe, eine Andacht und gute Gespräche zum Jahresbeginn.",
     "link": "https://www.4m-switzerland.ch/feuerabend/steinhausen/",
-    "linkLabel": "Details bei 4M"
+    "linkLabel": "Details bei 4M",
+    "host": "Feuerabend Steinhausen (4M)"
   },
   {
     "id": "allianz-27-gottesdienst",
@@ -72,7 +75,8 @@
     "place": "Rigi Kirche, Lettenstrasse 7, Rotkreuz",
     "summary": "Mehrere Gemeinden eröffnen gemeinsam die Allianzgebetswoche. Mit Programm für Primarschulkinder, Kinderbetreuung und Apéro.",
     "link": "https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf",
-    "linkLabel": "Flyer (PDF)"
+    "linkLabel": "Flyer (PDF)",
+    "host": "Evangelische Allianz Zug"
   },
   {
     "id": "allianz-27-outdoor",
@@ -84,7 +88,8 @@
     "place": "Seepromenade Zug, beim Springbrunnen",
     "summary": "Singen und Beten im Freien. Bei schlechtem Wetter unter der gedeckten Promenade.",
     "link": "https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf",
-    "linkLabel": "Flyer (PDF)"
+    "linkLabel": "Flyer (PDF)",
+    "host": "Evangelische Allianz Zug"
   },
   {
     "id": "allianz-27-gebet-1",
@@ -96,7 +101,8 @@
     "place": "Vorstadt 30, Zug",
     "summary": "Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.",
     "link": "https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf",
-    "linkLabel": "Flyer (PDF)"
+    "linkLabel": "Flyer (PDF)",
+    "host": "Evangelische Allianz Zug"
   },
   {
     "id": "allianz-27-gebet-2",
@@ -108,7 +114,8 @@
     "place": "Viva Kirche Zug, Beim Bahnhof 5, Steinhausen",
     "summary": "Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.",
     "link": "https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf",
-    "linkLabel": "Flyer (PDF)"
+    "linkLabel": "Flyer (PDF)",
+    "host": "Evangelische Allianz Zug"
   },
   {
     "id": "allianz-27-gebet-3",
@@ -120,7 +127,8 @@
     "place": "Christlicher Treffpunkt Zug, Zugerstrasse 64a, Baar",
     "summary": "Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.",
     "link": "https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf",
-    "linkLabel": "Flyer (PDF)"
+    "linkLabel": "Flyer (PDF)",
+    "host": "Evangelische Allianz Zug"
   },
   {
     "id": "allianz-27-gebet-4",
@@ -132,7 +140,8 @@
     "place": "Rigi Kirche, Lettenstrasse 7, Rotkreuz",
     "summary": "Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.",
     "link": "https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf",
-    "linkLabel": "Flyer (PDF)"
+    "linkLabel": "Flyer (PDF)",
+    "host": "Evangelische Allianz Zug"
   },
   {
     "id": "allianz-27-gebet-5",
@@ -144,7 +153,8 @@
     "place": "FEG Ägeri, Gewerbestrasse 1, Unterägeri",
     "summary": "Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.",
     "link": "https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf",
-    "linkLabel": "Flyer (PDF)"
+    "linkLabel": "Flyer (PDF)",
+    "host": "Evangelische Allianz Zug"
   },
   {
     "id": "allianz-27-gebet-6",
@@ -156,7 +166,8 @@
     "place": "Adventgemeinde, Falkenweg 10, Baar",
     "summary": "Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.",
     "link": "https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf",
-    "linkLabel": "Flyer (PDF)"
+    "linkLabel": "Flyer (PDF)",
+    "host": "Evangelische Allianz Zug"
   },
   {
     "id": "feuerabend-2027",
@@ -181,7 +192,8 @@
     "place": "Weid 3, Steinhausen",
     "summary": "Feuer, Gemeinschaft, Tiefe. Essen und Grilladen bringst du selber mit, Getränke sind da. Unkostenbeitrag CHF 5.",
     "link": "https://www.4m-switzerland.ch/feuerabend/steinhausen/",
-    "linkLabel": "Details bei 4M"
+    "linkLabel": "Details bei 4M",
+    "host": "Feuerabend Steinhausen (4M)"
   },
   {
     "id": "schneeschuh-2027",
@@ -191,7 +203,32 @@
     "start": "2027-02-13",
     "summary": "Mit Schneeschuhen unterwegs und danach Fondue im Freien. Mit Anmeldung.",
     "link": "https://www.4m-switzerland.ch/feuerabend/steinhausen/",
-    "linkLabel": "Zur Anmeldung"
+    "linkLabel": "Zur Anmeldung",
+    "host": "Feuerabend Steinhausen (4M)"
+  },
+  {
+    "id": "entdecke-gott-2027",
+    "title": "Glaubenskurs «Entdecke Gott»",
+    "category": "Kurs",
+    "published": "2026-12-23",
+    "dates": [
+      "2027-03-02",
+      "2027-03-09",
+      "2027-03-16",
+      "2027-03-23",
+      "2027-03-30",
+      "2027-04-06",
+      "2027-04-13",
+      "2027-04-20",
+      "2027-04-27",
+      "2027-05-04"
+    ],
+    "time": "19.00–20.30 Uhr",
+    "place": "Dialoghotel Eckstein, Langgasse 9, Baar",
+    "summary": "Zehn Abende zu grossen Fragen des Lebens und des Glaubens. Apéro ab 18.30 Uhr, kostenlos, mit Anmeldung.",
+    "link": "https://icf.church/zug/de/entdeckegott/",
+    "linkLabel": "Zum Kurs",
+    "host": "ICF Zug"
   },
   {
     "id": "kirche-fuer-andere-2027",
@@ -203,7 +240,8 @@
     "place": "regionale Treffpunkte in der ganzen Schweiz",
     "summary": "Konferenz mit Übertragung an über 60 Orte und Austausch vor Ort. Am Sonntag folgt ein nationaler Gottesdienst.",
     "link": "https://kirchefuerandere.ch/",
-    "linkLabel": "Zur Konferenz"
+    "linkLabel": "Zur Konferenz",
+    "host": "Kirche für Andere"
   },
   {
     "id": "frauenwochenende-2027",
@@ -211,20 +249,22 @@
     "category": "Frauen",
     "published": "2026-12-23",
     "start": "2027-08-27",
-    "summary": "Zeit für dich und für Begegnungen, organisiert von der Viva Kirche Zug.",
+    "summary": "Zeit für dich und für Begegnungen.",
     "link": "https://www.vivakirche-zug.ch/2026/09/frauenwochenende-2027/",
     "linkLabel": "Zum Wochenende",
-    "end": "2027-08-29"
+    "end": "2027-08-29",
+    "host": "Viva Kirche Zug"
   },
   {
     "id": "alphalive-baar-2027",
-    "title": "Alphalive: Kursstart in Baar",
+    "title": "Glaubenskurs «Alphalive»",
     "category": "Kurs",
     "published": "2026-12-23",
     "start": "2027-09-01",
     "place": "Baar",
-    "summary": "Ein Kurs für alle, die Fragen an das Leben und den Glauben haben: Essen, kurzer Input, offenes Gespräch. Der Start ist geplant, Details folgen bei der Pfarrei Baar.",
+    "summary": "Essen, kurzer Input und offenes Gespräch für alle, die Fragen an das Leben und den Glauben haben. Der Start ist geplant, Details folgen beim Veranstalter.",
     "link": "https://www.pfarrei-baar.ch/alphalive/",
-    "linkLabel": "Zur Pfarrei Baar"
+    "linkLabel": "Zum Kurs",
+    "host": "Pfarrei Baar"
   }
 ]

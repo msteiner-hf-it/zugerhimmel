@@ -70,6 +70,7 @@ function row(ev, d){
   return `<li>
     <div class="day">${num}${MONTHS[d.getMonth()]}<br>${d.getFullYear()}</div>
     <div><h3>${esc(ev.title)}</h3><p class="when">${esc(when)}</p><p>${esc(ev.summary)}</p>
+      ${ev.host ? `<p class="more">Veranstalter: ${esc(ev.host)}</p>` : ''}
       ${later.length ? `<p class="more">Weitere Daten: ${later.map(x => `${x.getDate()}.${x.getMonth()+1}.`).join(', ')}</p>` : ''}
       ${ev.image ? `<button class="flyer" type="button" aria-label="Flyer vergrössern: ${esc(ev.title)}"><img src="${esc(ev.image)}" alt="Flyer: ${esc(ev.title)}" loading="lazy"></button>` : ''}
     </div>

@@ -220,5 +220,6 @@ footer a:hover{color:var(--ochre-soft)}
 p.gap-s{margin-top:20px}
 p.gap-m{margin-top:40px}
 p.gap-l,.qa.gap-l{margin-top:56px}
+h2.gap-l{margin-top:88px}
 .gap-xl{margin-top:clamp(64px,10vw,120px)}
 .night p.verse{max-width:22em;color:#fff}

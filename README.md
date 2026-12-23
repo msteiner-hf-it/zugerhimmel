@@ -35,6 +35,7 @@ Neuen Block in `events.json` ergänzen, committen, pushen. Vergangene Anlässe w
       "start": "2027-02-20",
       "time": "19.00 Uhr",
       "place": "Ort",
+      "host": "Veranstalter",
       "summary": "Ein bis zwei Sätze.",
       "link": "https://…",
       "linkLabel": "Mehr dazu",
@@ -49,7 +50,7 @@ Für das Datum genau eine Variante verwenden:
 
 Mit `"except": ["2027-01-11"]` fällt ein einzelner Termin aus.
 
-`time`, `place`, `link`, `linkLabel` und `image` sind freiwillig. Neue Kategorien erscheinen automatisch im Filter.
+`time`, `place`, `host`, `link`, `linkLabel` und `image` sind freiwillig. Neue Kategorien erscheinen automatisch im Filter.
 
 ## Unternehmer eintragen
 In `unternehmer.json`. Sobald ein Eintrag da ist, verschwindet das Beispiel. `satz`, `link` und `bild` sind freiwillig.
