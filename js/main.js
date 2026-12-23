@@ -29,6 +29,8 @@ const MONTHS = ['Januar','Februar','März','April','Mai','Juni','Juli','August',
 const DAYS = ['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
 const day = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); };
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+// Nur echte Webadressen als Link zulassen
+const web = u => /^https?:\/\//i.test(u || '') ? esc(u) : '';
 const now = new Date();
 const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
 
@@ -71,7 +73,7 @@ function row(ev, d){
       ${later.length ? `<p class="more">Weitere Daten: ${later.map(x => `${x.getDate()}.${x.getMonth()+1}.`).join(', ')}</p>` : ''}
       ${ev.image ? `<button class="flyer" type="button" aria-label="Flyer vergrössern: ${esc(ev.title)}"><img src="${esc(ev.image)}" alt="Flyer: ${esc(ev.title)}" loading="lazy"></button>` : ''}
     </div>
-    ${ev.link ? `<a class="go" href="${esc(ev.link)}" aria-label="${esc(ev.linkLabel || 'Mehr dazu')}: ${esc(ev.title)}">${esc(ev.linkLabel || 'Mehr dazu')}</a>` : ''}
+    ${web(ev.link) ? `<a class="go" href="${web(ev.link)}" aria-label="${esc(ev.linkLabel || 'Mehr dazu')}: ${esc(ev.title)}">${esc(ev.linkLabel || 'Mehr dazu')}</a>` : ''}
   </li>`;
 }
 
@@ -155,7 +157,7 @@ if (firms) fetch('unternehmer.json').then(r => r.json()).then(all => {
   firms.innerHTML = [...all].sort((a, b) => a.firma.localeCompare(b.firma, 'de')).map(f => `<li>
     ${f.bild ? `<img src="${esc(f.bild)}" alt="" loading="lazy">` : ''}
     <h3>${esc(f.firma)}</h3><p class="when">${esc([f.name, f.branche, f.ort].filter(Boolean).join(', '))}</p>
-    ${f.satz ? `<p>«${esc(f.satz)}»</p>` : ''}${f.link ? `<a href="${esc(f.link)}" rel="sponsored">Zur Webseite</a>` : ''}</li>`).join('');
+    ${f.satz ? `<p>«${esc(f.satz)}»</p>` : ''}${web(f.link) ? `<a href="${web(f.link)}" rel="sponsored">Zur Webseite</a>` : ''}</li>`).join('');
   document.querySelector('[data-firms-note]').hidden = true;
 }).catch(() => {});
 

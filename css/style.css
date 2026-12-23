@@ -215,3 +215,10 @@ footer a:hover{color:var(--ochre-soft)}
 .ask{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px clamp(28px,5vw,72px);align-items:center}
 .ask img{width:100%;height:auto;display:block}
 @media(max-width:760px){.ask{grid-template-columns:minmax(0,1fr)}.ask img{max-width:320px}}
+
+/* Abstände (statt style-Attributen, die die Sicherheitsregel blockiert) */
+p.gap-s{margin-top:20px}
+p.gap-m{margin-top:40px}
+p.gap-l,.qa.gap-l{margin-top:56px}
+.gap-xl{margin-top:clamp(64px,10vw,120px)}
+.night p.verse{max-width:22em;color:#fff}

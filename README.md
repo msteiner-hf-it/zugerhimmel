@@ -72,9 +72,17 @@ In `unternehmer.json`. Sobald ein Eintrag da ist, verschwindet das Beispiel. `sa
 3. DNS von zugerhimmel.ch auf GitHub Pages umstellen.
 4. In GitHub unter Settings → Pages die Domain `zugerhimmel.ch` eintragen (erstellt die Datei `CNAME`) und «Enforce HTTPS» einschalten.
 
+## Sicherheit
+- Zwei-Faktor-Anmeldung für GitHub, Domain-Anbieter und Mailbox einschalten.
+- Vor der DNS-Umstellung die Domain in den persönlichen GitHub-Einstellungen unter «Pages» bestätigen. Den TXT-Eintrag danach stehen lassen und keinen Wildcard-Eintrag (`*.zugerhimmel.ch`) setzen.
+- Nach der Bestätigung schickt FormSubmit einen Zufallscode. Damit in `index.html` (zweimal) und `veranstaltungen.html` (einmal) die Mailadresse in `https://formsubmit.co/…` ersetzen.
+- Jede Seite enthält eine Content-Security-Policy. Sie erlaubt nur eigene Dateien. Wer einen neuen Dienst einbindet (z. B. Brevo), muss dessen Adresse dort ergänzen, für Formulare bei `form-action`. Attribute wie `style="…"` und `onclick="…"` sind blockiert.
+- Keine Passwörter, Schlüssel oder Mailadressen von Abonnenten ins Repo legen, es ist öffentlich.
+
 ## Newsletter
 Anmeldungen kommen vorerst als E-Mail an kontakt@zugerhimmel.ch. So stellst du auf Brevo um:
 1. In Brevo eine Liste und ein Anmeldeformular mit Double-Opt-in erstellen.
 2. In `index.html` und `veranstaltungen.html` beim Newsletter-Formular die `action` durch die Brevo-Adresse ersetzen, das E-Mail-Feld in `EMAIL` umbenennen und die drei Felder mit `_` am Anfang entfernen.
-3. In `datenschutz.html` im Abschnitt «Newsletter» FormSubmit durch Brevo ersetzen.
-4. Bisherige Adressen in Brevo importieren.
+3. Die Brevo-Adresse auf beiden Seiten in der Content-Security-Policy bei `form-action` ergänzen.
+4. In `datenschutz.html` im Abschnitt «Newsletter» FormSubmit durch Brevo ersetzen.
+5. Bisherige Adressen in Brevo importieren.

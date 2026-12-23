@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Nur eigene Dateien laden, Formulare nur an FormSubmit senden -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; form-action 'self' https://formsubmit.co; base-uri 'none'">
 <title>ZUGERHIMMEL – Raum für Glaube im Alltag</title>
 <meta name="description" content="Ein offener, christlich geprägter Raum im Kanton Zug: für Begegnung, Hoffnung und christliches Leben mitten im Alltag.">
 <link rel="canonical" href="https://zugerhimmel.ch/">
@@ -93,7 +95,7 @@
       <input type="hidden" name="_next" value="https://zugerhimmel.ch/danke.html">
       <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label>Deine E-Mail<input id="n-mail" type="email" name="email" required autocomplete="email"></label>
-      <label class="ok"><input id="n-ok" type="checkbox" name="Newsletter" value="Ja" required><span>Ja, ich möchte den Newsletter erhalten. Abmelden kann ich mich jederzeit. <a href="datenschutz.html">Datenschutz</a></span></label>
+      <label class="ok"><input id="n-ok" type="checkbox" name="Newsletter" value="Ja" required><span>Ja, ich möchte den Newsletter erhalten. Die Anmeldung läuft über FormSubmit, abmelden kann ich mich jederzeit. <a href="datenschutz.html">Datenschutz</a></span></label>
       <div><button class="btn btn-main" type="submit">Newsletter abonnieren</button></div>
     </form>
   </div>
@@ -156,7 +158,7 @@
         <option>Ich habe Fragen und suche das Gespräch</option><option>Ich möchte einen Anlass melden</option><option>Ich möchte mitdenken oder eine Initiative vorstellen</option><option>Ich möchte mein Unternehmen vorstellen</option><option>Etwas anderes</option>
       </select></label>
       <label class="full">Nachricht<textarea id="f-text" name="Nachricht" required></textarea></label>
-      <label class="full ok"><input id="f-ok" type="checkbox" name="Einwilligung" value="Ja" required><span>Ich bin einverstanden, dass meine Angaben zur Bearbeitung dieser Anfrage gespeichert werden. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span></label>
+      <label class="full ok"><input id="f-ok" type="checkbox" name="Einwilligung" value="Ja" required><span>Ich bin einverstanden, dass meine Angaben zur Bearbeitung dieser Anfrage gespeichert und über FormSubmit übermittelt werden. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span></label>
       <div class="full"><button class="btn btn-dark" type="submit">Nachricht senden</button></div>
     </form>
   </div>
