@@ -208,3 +208,7 @@ footer a:hover{color:var(--ochre-soft)}
 .firms .when{font-weight:600;margin:6px 0 12px}
 .firms a{font-weight:600;display:inline-block;margin-top:12px}
 .rules li{padding:14px 0;border-bottom:1px solid #cdc5b4}
+.me .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px clamp(28px,6vw,88px);align-items:center}
+.me img{width:100%;height:auto;display:block}
+.me blockquote{font-size:clamp(1.45rem,2.6vw,2.1rem)}
+@media(max-width:760px){.me .wrap{grid-template-columns:minmax(0,1fr)}.me img{max-width:340px}}
