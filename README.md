@@ -76,7 +76,7 @@ In `unternehmer.json`. Sobald ein Eintrag da ist, verschwindet das Beispiel. `sa
 ## Sicherheit
 - Zwei-Faktor-Anmeldung für GitHub, Domain-Anbieter und Mailbox einschalten.
 - Vor der DNS-Umstellung die Domain in den persönlichen GitHub-Einstellungen unter «Pages» bestätigen. Den TXT-Eintrag danach stehen lassen und keinen Wildcard-Eintrag (`*.zugerhimmel.ch`) setzen.
-- Nach der Bestätigung schickt FormSubmit einen Zufallscode. Damit in `index.html` (zweimal) und `veranstaltungen.html` (einmal) die Mailadresse in `https://formsubmit.co/…` ersetzen.
+- Die Formulare verwenden den FormSubmit-Code statt der Mailadresse. Er gehört zu kontakt@zugerhimmel.ch. Nach der DNS-Umstellung muss das Formular auf zugerhimmel.ch einmal neu bestätigt werden (Mail «Activate FormSubmit»).
 - Jede Seite enthält eine Content-Security-Policy. Sie erlaubt nur eigene Dateien. Wer einen neuen Dienst einbindet (z. B. Brevo), muss dessen Adresse dort ergänzen, für Formulare bei `form-action`. Attribute wie `style="…"` und `onclick="…"` sind blockiert.
 - Keine Passwörter, Schlüssel oder Mailadressen von Abonnenten ins Repo legen, es ist öffentlich.
 
