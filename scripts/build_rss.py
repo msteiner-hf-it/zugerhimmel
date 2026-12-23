@@ -1,79 +1,151 @@
 #!/usr/bin/env python3
-"""
-Erzeugt events-rss.xml aus events.json.
-Wird automatisch von der GitHub Action .github/workflows/build-rss.yml ausgeführt,
-sobald events.json im Repo geändert und gepusht wird.
+"""Erzeugt events-rss.xml und events.ics aus events.json.
 
-Ein Newsletter-Dienst (z. B. Brevo) kann events-rss.xml als RSS-Quelle abonnieren
-und verschickt dann automatisch eine E-Mail an alle Abonnenten, sobald ein neuer
-Eintrag im Feed erscheint.
+Läuft automatisch über .github/workflows/build-rss.yml, sobald events.json
+gepusht wird. Den Feed kann ein Newsletter-Dienst (z. B. Brevo) lesen, die
+Datei events.ics lässt sich in Handy- und Computerkalendern abonnieren.
 """
 import json
-import sys
-from datetime import datetime, timezone
+import re
+from datetime import date, datetime, timedelta, timezone
 from email.utils import format_datetime
 from html import escape
 from pathlib import Path
 
-SITE_URL = "https://zugerhimmel.ch"
+SITE = "https://zugerhimmel.ch"
+ROOT = Path(__file__).resolve().parent.parent
+DAYS = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"]
+ICS_DAYS = ["SU", "MO", "TU", "WE", "TH", "FR", "SA"]
+NTH = ["", "ersten", "zweiten", "dritten", "vierten"]
 
-def load_events(path: Path):
-    with path.open(encoding="utf-8") as f:
-        data = json.load(f)
-    if not isinstance(data, list):
-        raise ValueError("events.json muss eine Liste von Objekten sein")
-    return data
 
-def parse_date(value: str) -> datetime:
-    dt = datetime.fromisoformat(value)
-    if dt.tzinfo is None:
-        dt = dt.replace(tzinfo=timezone.utc)
-    return dt
+def d(s):
+    return date.fromisoformat(s).strftime("%d.%m.%Y")
 
-def build_rss(events):
-    items = []
-    for ev in events:
-        title = escape(ev.get("title", "Veranstaltung"))
-        summary = escape(ev.get("summary", ""))
-        link = ev.get("link") or SITE_URL
-        if not link.startswith("http"):
-            link = f"{SITE_URL}/{link.lstrip('/')}"
-        guid = ev.get("id", link)
-        pub_date = format_datetime(parse_date(ev["date"])) if ev.get("date") else ""
-        items.append(f"""    <item>
-      <title>{title}</title>
-      <link>{escape(link)}</link>
-      <guid isPermaLink="false">{escape(guid)}</guid>
-      <pubDate>{pub_date}</pubDate>
-      <description>{summary}</description>
-    </item>""")
 
-    items_xml = "\n".join(items)
-    now = format_datetime(datetime.now(timezone.utc))
+def when(ev):
+    if ev.get("weekly") is not None:
+        text = f"Jeden {DAYS[ev['weekly']]}"
+    elif ev.get("monthly"):
+        text = f"Jeden {NTH[ev['monthly']['week']]} {DAYS[ev['monthly']['day']]} im Monat"
+    elif ev.get("dates"):
+        text = ", ".join(d(x) for x in ev["dates"])
+    else:
+        text = d(ev["start"]) + (f" bis {d(ev['end'])}" if ev.get("end") else "")
+    return ", ".join(x for x in (text, ev.get("time"), ev.get("place")) if x)
+
+
+def rfc(s):
+    return format_datetime(datetime.fromisoformat(s).replace(hour=8, tzinfo=timezone.utc))
+
+
+def rss(events):
+    items = "".join(f"""
+    <item>
+      <title>{escape(e['title'])}</title>
+      <link>{escape(e.get('link') or SITE + '/veranstaltungen.html')}</link>
+      <guid isPermaLink="false">{escape(e['id'])}</guid>
+      <pubDate>{rfc(e['published'])}</pubDate>
+      <description>{escape(when(e) + '. ' + e.get('summary', ''))}</description>
+    </item>""" for e in sorted(events, key=lambda e: e["published"], reverse=True))
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>ZUGERHIMMEL – Veranstaltungen</title>
-    <link>{SITE_URL}</link>
-    <description>Aktuelle Veranstaltungen und Anlässe von ZUGERHIMMEL</description>
-    <lastBuildDate>{now}</lastBuildDate>
+    <title>ZUGERHIMMEL – Anlässe</title>
+    <link>{SITE}</link>
+    <description>Neue Anlässe auf ZUGERHIMMEL</description>
     <language>de-CH</language>
-{items_xml}
+    <lastBuildDate>{format_datetime(datetime.now(timezone.utc))}</lastBuildDate>{items}
   </channel>
 </rss>
 """
 
-def main():
-    root = Path(__file__).resolve().parent.parent
-    events_path = root / "events.json"
-    output_path = root / "events-rss.xml"
 
-    events = load_events(events_path)
-    # Neueste zuerst im Feed, damit Newsletter-Dienste den neusten Eintrag oben sehen
-    events_sorted = sorted(events, key=lambda e: e.get("date", ""), reverse=True)
-    rss = build_rss(events_sorted)
-    output_path.write_text(rss, encoding="utf-8")
-    print(f"events-rss.xml geschrieben mit {len(events)} Einträgen.")
+# ---------- Kalender (iCalendar) ----------
+def text(s):
+    return s.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+
+
+def fold(line):
+    """Zeilen auf höchstens 75 Bytes umbrechen, wie es der Standard verlangt."""
+    out, cur = [], ""
+    for ch in line:
+        if len((cur + ch).encode()) > 73:
+            out.append(cur)
+            cur = " "
+        cur += ch
+    return "\r\n".join(out + [cur])
+
+
+def first_day(ev):
+    """Erster Termin eines wiederkehrenden Anlasses ab dem Datum der Veröffentlichung."""
+    x = date.fromisoformat(ev["published"])
+    while True:
+        wd = (x.weekday() + 1) % 7
+        if wd == ev.get("weekly") or (ev.get("monthly") and wd == ev["monthly"]["day"] and (x.day + 6) // 7 == ev["monthly"]["week"]):
+            return x
+        x += timedelta(days=1)
+
+
+def ics(events):
+    lines = """BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZUGERHIMMEL//Anlaesse//DE
+X-WR-CALNAME:ZUGERHIMMEL
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE""".split("\n")
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    for e in events:
+        rule = None
+        if e.get("weekly") is not None:
+            days, rule = [first_day(e)], f"FREQ=WEEKLY;BYDAY={ICS_DAYS[e['weekly']]}"
+        elif e.get("monthly"):
+            days, rule = [first_day(e)], f"FREQ=MONTHLY;BYDAY={e['monthly']['week']}{ICS_DAYS[e['monthly']['day']]}"
+        else:
+            days = [date.fromisoformat(x) for x in e.get("dates") or [e["start"]]]
+        times = [h.zfill(2) + m + "00" for h, m in re.findall(r"(\d{1,2})\.(\d\d)", e.get("time", ""))]
+        for x in days:
+            day = x.strftime("%Y%m%d")
+            lines += ["BEGIN:VEVENT", f"UID:{e['id']}-{day}@zugerhimmel.ch", f"DTSTAMP:{stamp}"]
+            if times:
+                lines.append(f"DTSTART;TZID=Europe/Zurich:{day}T{times[0]}")
+                if len(times) > 1:
+                    lines.append(f"DTEND;TZID=Europe/Zurich:{day}T{times[1]}")
+                lines += [f"EXDATE;TZID=Europe/Zurich:{q.replace('-', '')}T{times[0]}" for q in e.get("except", [])]
+            else:
+                last = date.fromisoformat(e.get("end") or x.isoformat()) + timedelta(days=1)
+                lines += [f"DTSTART;VALUE=DATE:{day}", f"DTEND;VALUE=DATE:{last:%Y%m%d}"]
+            if rule:
+                lines.append("RRULE:" + rule)
+            lines += ["SUMMARY:" + text(e["title"]), "DESCRIPTION:" + text(e.get("summary", ""))]
+            if e.get("place"):
+                lines.append("LOCATION:" + text(e["place"]))
+            if e.get("link"):
+                lines.append("URL:" + e["link"])
+            lines.append("END:VEVENT")
+    return "\r\n".join(fold(x) for x in lines + ["END:VCALENDAR"]) + "\r\n"
+
+
+def main():
+    events = json.loads((ROOT / "events.json").read_text(encoding="utf-8"))
+    (ROOT / "events-rss.xml").write_text(rss(events), encoding="utf-8")
+    (ROOT / "events.ics").write_bytes(ics(events).encode("utf-8"))
+    print(f"events-rss.xml und events.ics geschrieben mit {len(events)} Anlässen.")
+
 
 if __name__ == "__main__":
-    sys.exit(main())
+    main()

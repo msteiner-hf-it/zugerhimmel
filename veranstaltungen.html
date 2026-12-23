@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalender – ZUGERHIMMEL</title>
+<meta name="description" content="Kalender für christliche Anlässe im Kanton Zug: Gebet, Gottesdienste, Kurse und Gemeinschaft.">
+<link rel="canonical" href="https://zugerhimmel.ch/veranstaltungen.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZUGERHIMMEL">
+<meta property="og:title" content="Kalender – ZUGERHIMMEL">
+<meta property="og:description" content="Kalender für christliche Anlässe im Kanton Zug: Gebet, Gottesdienste, Kurse und Gemeinschaft.">
+<meta property="og:url" content="https://zugerhimmel.ch/veranstaltungen.html">
+<meta property="og:image" content="https://zugerhimmel.ch/assets/vorschau.jpg">
+<meta name="theme-color" content="#2B3A55">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="ZUGERHIMMEL – Anlässe" href="events-rss.xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="top">
+  <nav class="wrap" aria-label="Hauptmenü">
+    <a class="brand" href="index.html">ZUGERHIMMEL</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+    <ul id="menu">
+      <li><a href="fragen.html">Fragen</a></li>
+      <li><a href="veranstaltungen.html" aria-current="page">Kalender</a></li>
+      <li><a href="vernetzen.html">Vernetzen</a></li>
+      <li><a href="unternehmer.html">Unternehmer</a></li>
+      <li><a href="index.html#ueber">Über uns</a></li>
+      <li><a href="index.html#kontakt">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="inhalt">
+
+<div class="wrap page">
+  <h1>Was läuft in Zug?</h1>
+  <p class="lead">Der Kalender für christliche Anlässe im Kanton Zug. Tippe auf einen Tag, um zu sehen, was stattfindet.</p>
+  <div class="filter" role="group" aria-label="Nach Art filtern"></div>
+  <div class="cal">
+    <div class="cal-top"><h2 aria-live="polite">Kalender</h2><button type="button" data-go="-1">Zurück</button><button type="button" data-go="1">Weiter</button></div>
+    <div class="wd" aria-hidden="true"><span>Mo</span><span>Di</span><span>Mi</span><span>Do</span><span>Fr</span><span>Sa</span><span>So</span></div>
+    <div class="days"></div>
+  </div>
+  <div class="list-head" data-head><h2>Die nächsten Anlässe</h2></div>
+  <ul class="events" data-events aria-live="polite"><li class="note">Die Anlässe werden geladen. Bleibt die Liste leer, aktiviere JavaScript oder schreib an kontakt@zugerhimmel.ch.</li></ul>
+  <p class="soft">Durchgeführt werden die Anlässe von den jeweiligen Veranstaltern. Massgebend sind deren Angaben, die du über den Link findest.</p>
+</div>
+<section>
+  <div class="wrap two">
+    <h2>Dein Anlass fehlt?</h2>
+    <div>
+      <p class="lead">Gemeinden, Initiativen und Gruppen dürfen ihre Anlässe kostenlos melden.</p>
+      <p>Schick uns Titel, Datum, Zeit, Ort und einen Link. Wir prüfen den Eintrag und schalten ihn auf.</p>
+      <p><a class="btn btn-dark" href="index.html#anlass-melden">Anlass melden</a></p>
+      <p>Du möchtest alles direkt in deinem Handy haben? <a href="webcal://zugerhimmel.ch/events.ics">Kalender abonnieren</a></p>
+    </div>
+  </div>
+</section>
+<section id="newsletter" class="night">
+  <div class="wrap mail">
+    <div><h2>Das läuft in Zug</h2><p>Statt jede Webseite einzeln abzusuchen: Einmal im Monat bekommst du die wichtigsten christlichen Anlässe im Kanton Zug in einer E-Mail.</p></div>
+    <form action="https://formsubmit.co/kontakt@zugerhimmel.ch" method="POST" aria-label="Newsletter abonnieren">
+      <!-- Übergang zu Brevo: siehe README, Abschnitt «Newsletter» -->
+      <input type="hidden" name="_subject" value="Newsletter-Anmeldung über zugerhimmel.ch">
+      <input type="hidden" name="_next" value="https://zugerhimmel.ch/danke.html">
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label>Deine E-Mail<input id="n-mail" type="email" name="email" required autocomplete="email"></label>
+      <label class="ok"><input id="n-ok" type="checkbox" name="Newsletter" value="Ja" required><span>Ja, ich möchte den Newsletter erhalten. Abmelden kann ich mich jederzeit. <a href="datenschutz.html">Datenschutz</a></span></label>
+      <div><button class="btn btn-main" type="submit">Newsletter abonnieren</button></div>
+    </form>
+  </div>
+</section>
+<section class="dim" hidden>
+  <div class="wrap"><h2>Rückblick</h2><ul class="events" data-past></ul></div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div><a class="brand" href="index.html">ZUGERHIMMEL</a><p>Raum für Glaube im Alltag</p></div>
+    <ul>
+      <li><a href="mailto:kontakt@zugerhimmel.ch">kontakt@zugerhimmel.ch</a></li>
+      <li><a href="impressum.html">Impressum</a></li>
+      <li><a href="datenschutz.html">Datenschutz</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

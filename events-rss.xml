@@ -1,17 +1,136 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>ZUGERHIMMEL – Veranstaltungen</title>
+    <title>ZUGERHIMMEL – Anlässe</title>
     <link>https://zugerhimmel.ch</link>
-    <description>Aktuelle Veranstaltungen und Anlässe von ZUGERHIMMEL</description>
-    <lastBuildDate>Tue, 04 Aug 2026 09:41:08 +0000</lastBuildDate>
+    <description>Neue Anlässe auf ZUGERHIMMEL</description>
     <language>de-CH</language>
+    <lastBuildDate>Tue, 22 Dec 2026 23:08:52 +0000</lastBuildDate>
+    <item>
+      <title>OPENSKY-ZUG</title>
+      <link>https://opensky-zug.ch/</link>
+      <guid isPermaLink="false">opensky-zug</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Jeden Montag, 19.00 Uhr, Seeufer Zug, gedeckte Promenade beim Springbrunnen. Anbetung unter freiem Himmel, bei jedem Wetter. Wer möchte, kommt ins Gespräch oder lässt für sich beten.</description>
+    </item>
+    <item>
+      <title>Ägeri-Gebet</title>
+      <link>https://zugerhimmel.ch/veranstaltungen.html</link>
+      <guid isPermaLink="false">aegeri-gebet</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Jeden ersten Dienstag im Monat, 10.30–11.15 Uhr, Raum der Stille, Ländli Oberägeri. Offenes Gebet. Treffpunkt ist um 10.25 Uhr vor dem Schwesternhaus.</description>
+    </item>
+    <item>
+      <title>Gottesdienst zum Jahresstart</title>
+      <link>https://vivakirche-zug.ch/</link>
+      <guid isPermaLink="false">jahresstart-viva-2027</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>03.01.2027, 10.00–11.30 Uhr, Viva Kirche Zug, Beim Bahnhof 5, Steinhausen. Gemeinsam ins neue Jahr starten.</description>
+    </item>
+    <item>
+      <title>Neujahrsapéro am See</title>
+      <link>https://www.4m-switzerland.ch/feuerabend/steinhausen/</link>
+      <guid isPermaLink="false">neujahrsapero-2027</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>08.01.2027, 19.00–22.00 Uhr, Brügli am Zugersee. Feuer, Suppe, eine Andacht und gute Gespräche zum Jahresbeginn.</description>
+    </item>
+    <item>
+      <title>Allianzgottesdienst</title>
+      <link>https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf</link>
+      <guid isPermaLink="false">allianz-27-gottesdienst</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>10.01.2027, 10.00 Uhr, Rigi Kirche, Lettenstrasse 7, Rotkreuz. Mehrere Gemeinden eröffnen gemeinsam die Allianzgebetswoche. Mit Programm für Primarschulkinder, Kinderbetreuung und Apéro.</description>
+    </item>
+    <item>
+      <title>Allianzgebetswoche: Anbetung am See</title>
+      <link>https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf</link>
+      <guid isPermaLink="false">allianz-27-outdoor</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>11.01.2027, 19.00 Uhr, Seepromenade Zug, beim Springbrunnen. Singen und Beten im Freien. Bei schlechtem Wetter unter der gedeckten Promenade.</description>
+    </item>
+    <item>
+      <title>Allianzgebetswoche: Gebetstreffen</title>
+      <link>https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf</link>
+      <guid isPermaLink="false">allianz-27-gebet-1</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>12.01.2027, 7.00 Uhr, Vorstadt 30, Zug. Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.</description>
+    </item>
+    <item>
+      <title>Allianzgebetswoche: Gebetstreffen</title>
+      <link>https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf</link>
+      <guid isPermaLink="false">allianz-27-gebet-2</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>13.01.2027, 9.00 Uhr, Viva Kirche Zug, Beim Bahnhof 5, Steinhausen. Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.</description>
+    </item>
+    <item>
+      <title>Allianzgebetswoche: Gebetstreffen</title>
+      <link>https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf</link>
+      <guid isPermaLink="false">allianz-27-gebet-3</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>13.01.2027, 19.30 Uhr, Christlicher Treffpunkt Zug, Zugerstrasse 64a, Baar. Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.</description>
+    </item>
+    <item>
+      <title>Allianzgebetswoche: Gebetstreffen</title>
+      <link>https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf</link>
+      <guid isPermaLink="false">allianz-27-gebet-4</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>14.01.2027, 19.30 Uhr, Rigi Kirche, Lettenstrasse 7, Rotkreuz. Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.</description>
+    </item>
+    <item>
+      <title>Allianzgebetswoche: Gebetstreffen</title>
+      <link>https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf</link>
+      <guid isPermaLink="false">allianz-27-gebet-5</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>14.01.2027, 19.45 Uhr, FEG Ägeri, Gewerbestrasse 1, Unterägeri. Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.</description>
+    </item>
+    <item>
+      <title>Allianzgebetswoche: Gebetstreffen</title>
+      <link>https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf</link>
+      <guid isPermaLink="false">allianz-27-gebet-6</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>15.01.2027, 19.30 Uhr, Adventgemeinde, Falkenweg 10, Baar. Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.</description>
+    </item>
+    <item>
+      <title>Feuerabend für Männer</title>
+      <link>https://www.4m-switzerland.ch/feuerabend/steinhausen/</link>
+      <guid isPermaLink="false">feuerabend-2027</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>22.01.2027, 26.02.2027, 19.03.2027, 09.04.2027, 14.05.2027, 18.06.2027, 09.07.2027, 20.08.2027, 24.09.2027, 15.10.2027, 05.11.2027, 10.12.2027, ab 19.00 Uhr, Weid 3, Steinhausen. Feuer, Gemeinschaft, Tiefe. Essen und Grilladen bringst du selber mit, Getränke sind da. Unkostenbeitrag CHF 5.</description>
+    </item>
+    <item>
+      <title>Schneeschuhwanderung mit Fondue</title>
+      <link>https://www.4m-switzerland.ch/feuerabend/steinhausen/</link>
+      <guid isPermaLink="false">schneeschuh-2027</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>13.02.2027. Mit Schneeschuhen unterwegs und danach Fondue im Freien. Mit Anmeldung.</description>
+    </item>
+    <item>
+      <title>Kirche für Andere</title>
+      <link>https://kirchefuerandere.ch/</link>
+      <guid isPermaLink="false">kirche-fuer-andere-2027</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>19.03.2027 bis 21.03.2027, regionale Treffpunkte in der ganzen Schweiz. Konferenz mit Übertragung an über 60 Orte und Austausch vor Ort. Am Sonntag folgt ein nationaler Gottesdienst.</description>
+    </item>
+    <item>
+      <title>Frauenwochenende: Ein Stück vom Glück</title>
+      <link>https://www.vivakirche-zug.ch/2026/09/frauenwochenende-2027/</link>
+      <guid isPermaLink="false">frauenwochenende-2027</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>27.08.2027 bis 29.08.2027. Zeit für dich und für Begegnungen, organisiert von der Viva Kirche Zug.</description>
+    </item>
+    <item>
+      <title>Alphalive: Kursstart in Baar</title>
+      <link>https://www.pfarrei-baar.ch/alphalive/</link>
+      <guid isPermaLink="false">alphalive-baar-2027</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>01.09.2027, Baar. Ein Kurs für alle, die Fragen an das Leben und den Glauben haben: Essen, kurzer Input, offenes Gespräch. Der Start ist geplant, Details folgen bei der Pfarrei Baar.</description>
+    </item>
     <item>
       <title>Eidgenössischer Dank-, Buss- und Bettag</title>
-      <link>https://zugerhimmel.ch/assets/20260920_eidg_dank_buss_bettag.png</link>
+      <link>https://zugerhimmel.ch/veranstaltungen.html</link>
       <guid isPermaLink="false">2026-09-20-dank-buss-bettag</guid>
-      <pubDate>Sun, 20 Sep 2026 15:00:00 +0200</pubDate>
-      <description>Gemeinsames Danken, Busse tun und Beten für unser Land – im Kanton Zug hinter dem Regierungsgebäude Zug.</description>
+      <pubDate>Tue, 04 Aug 2026 08:00:00 +0000</pubDate>
+      <description>20.09.2026, 15.00 Uhr, hinter dem Regierungsgebäude Zug. Gemeinsames Danken, Busse tun und Beten für unser Land.</description>
     </item>
   </channel>
 </rss>

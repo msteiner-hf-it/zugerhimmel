@@ -1,1131 +1,175 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de-CH">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ZUGERHIMMEL – Raum für Glaube im Alltag</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --sky-deep:#2B3A55;
-    --sky-mid:#4E6180;
-    --sky-light:#A9C0D6;
-    --ochre:#B98B4E;
-    --ochre-soft:#D9BD93;
-    --paper:#F7F4EE;
-    --paper-dim:#EFEAE0;
-    --ink:#22252B;
-    --ink-soft:#585B62;
-    --white:#FFFFFF;
-  }
-
-  *{box-sizing:border-box;margin:0;padding:0;}
-
-  html{scroll-behavior:smooth;}
-
-  body{
-    font-family:'Inter', sans-serif;
-    color:var(--ink);
-    line-height:1.65;
-    background:var(--paper);
-    overflow-x:hidden;
-  }
-
-  h1,h2,h3{
-    font-family:'Fraunces', serif;
-    font-weight:500;
-    letter-spacing:-0.01em;
-  }
-
-  a{color:inherit;text-decoration:none;}
-
-  .container{
-    max-width:760px;
-    margin:0 auto;
-    padding:0 28px;
-  }
-
-  /* ---------- HORIZON BACKGROUND ---------- */
-  .horizon-wrap{
-    position:relative;
-  }
-  .horizon-bg{
-    position:absolute;
-    top:0; left:0; right:0;
-    height:2600px;
-    z-index:-1;
-    background:linear-gradient(
-      to bottom,
-      var(--sky-deep) 0%,
-      var(--sky-mid) 14%,
-      var(--sky-light) 26%,
-      var(--ochre-soft) 34%,
-      var(--paper) 42%,
-      var(--paper) 100%
-    );
-    pointer-events:none;
-  }
-  .horizon-glow{
-    position:absolute;
-    top:0; left:0; right:0;
-    height:2600px;
-    z-index:-1;
-    background:radial-gradient(ellipse 800px 400px at 50% 22%, rgba(255,236,204,0.35), transparent 70%);
-    pointer-events:none;
-  }
-
-  /* ---------- HERO ---------- */
-  .hero{
-    min-height:92vh;
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-    text-align:center;
-    color:var(--white);
-    padding:40px 28px 80px;
-  }
-  .hero .eyebrow{
-    font-size:0.78rem;
-    letter-spacing:0.22em;
-    text-transform:uppercase;
-    color:var(--ochre-soft);
-    margin-bottom:22px;
-    opacity:0;
-    animation:rise 1s ease-out 0.1s forwards;
-  }
-  .hero h1{
-    font-size:clamp(3rem, 9vw, 5.6rem);
-    line-height:0.98;
-    margin-bottom:20px;
-    opacity:0;
-    animation:rise 1.1s ease-out 0.3s forwards;
-  }
-  .hero .claim{
-    font-family:'Fraunces', serif;
-    font-style:italic;
-    font-weight:400;
-    font-size:clamp(1.1rem, 2.4vw, 1.5rem);
-    color:var(--sky-light);
-    margin-bottom:34px;
-    opacity:0;
-    animation:rise 1.1s ease-out 0.5s forwards;
-  }
-  .hero p.lead{
-    max-width:560px;
-    font-size:1.05rem;
-    color:rgba(255,255,255,0.88);
-    margin-bottom:14px;
-    opacity:0;
-    animation:rise 1.1s ease-out 0.7s forwards;
-  }
-  .hero p.lead.dim{
-    color:rgba(255,255,255,0.62);
-    max-width:520px;
-    margin-bottom:42px;
-  }
-  @keyframes rise{
-    from{opacity:0; transform:translateY(16px);}
-    to{opacity:1; transform:translateY(0);}
-  }
-
-  .cta-row{
-    display:flex;
-    flex-wrap:wrap;
-    gap:14px;
-    justify-content:center;
-    opacity:0;
-    animation:rise 1.1s ease-out 0.9s forwards;
-  }
-  .btn{
-    display:inline-block;
-    padding:13px 26px;
-    border-radius:999px;
-    font-size:0.92rem;
-    font-weight:500;
-    transition:transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
-    white-space:nowrap;
-  }
-  .btn-primary{
-    background:var(--ochre);
-    color:var(--white);
-    box-shadow:0 6px 20px rgba(185,139,78,0.35);
-  }
-  .btn-primary:hover{transform:translateY(-2px); box-shadow:0 10px 26px rgba(185,139,78,0.45);}
-  .btn-ghost{
-    background:rgba(255,255,255,0.08);
-    color:var(--white);
-    border:1px solid rgba(255,255,255,0.35);
-  }
-  .btn-ghost:hover{background:rgba(255,255,255,0.16); transform:translateY(-2px);}
-
-  .scroll-hint{
-    margin-top:64px;
-    font-size:0.75rem;
-    letter-spacing:0.14em;
-    text-transform:uppercase;
-    color:rgba(255,255,255,0.5);
-    opacity:0;
-    animation:rise 1.1s ease-out 1.1s forwards;
-  }
-
-  /* ---------- SECTIONS ---------- */
-  section{
-    padding:96px 0;
-  }
-  section.tight{padding:72px 0;}
-
-  .eyebrow-mark{
-    display:inline-flex;
-    align-items:center;
-    gap:8px;
-    font-size:0.78rem;
-    letter-spacing:0.18em;
-    text-transform:uppercase;
-    color:var(--ochre);
-    margin-bottom:20px;
-    font-weight:600;
-  }
-  .eyebrow-mark::before{
-    content:"";
-    width:20px;
-    height:1px;
-    background:var(--ochre);
-  }
-
-  h2{
-    font-size:clamp(1.6rem, 4vw, 2.1rem);
-    margin-bottom:24px;
-    color:var(--ink);
-  }
-
-  p{
-    color:var(--ink-soft);
-    font-size:1.02rem;
-    max-width:600px;
-  }
-  p + p{margin-top:14px;}
-
-  .fade-in{
-    opacity:0;
-    transform:translateY(24px);
-    transition:opacity 0.8s ease, transform 0.8s ease;
-  }
-  .fade-in.visible{
-    opacity:1;
-    transform:translateY(0);
-  }
-
-  /* two-column ist/ist-nicht */
-  .grid-2{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:28px;
-    margin-top:32px;
-  }
-  .card{
-    background:var(--white);
-    border-radius:18px;
-    padding:30px 28px;
-    border:1px solid rgba(0,0,0,0.05);
-  }
-  .card.no{
-    background:transparent;
-    border:1px solid rgba(34,37,43,0.12);
-  }
-  .card h3{
-    font-size:1.05rem;
-    margin-bottom:16px;
-    font-weight:600;
-  }
-  .card.yes h3{color:var(--sky-deep);}
-  .card.no h3{color:var(--ink-soft);}
-  .card ul{
-    list-style:none;
-  }
-  .card li{
-    position:relative;
-    padding-left:22px;
-    margin-bottom:11px;
-    font-size:0.96rem;
-    color:var(--ink-soft);
-  }
-  .card.yes li::before{
-    content:"+";
-    position:absolute;
-    left:0;
-    color:var(--ochre);
-    font-weight:600;
-  }
-  .card.no li::before{
-    content:"–";
-    position:absolute;
-    left:0;
-    color:rgba(34,37,43,0.35);
-  }
-
-  /* finden-liste */
-  .find-list{
-    margin-top:28px;
-    display:flex;
-    flex-direction:column;
-    gap:0;
-  }
-  .find-item{
-    display:flex;
-    gap:20px;
-    padding:20px 0;
-    border-top:1px solid rgba(34,37,43,0.09);
-  }
-  .find-item:last-child{border-bottom:1px solid rgba(34,37,43,0.09);}
-  .find-item .mark{
-    font-family:'Fraunces', serif;
-    font-style:italic;
-    color:var(--ochre);
-    font-size:1.05rem;
-    flex-shrink:0;
-    width:26px;
-  }
-  .find-item p{margin:0; font-size:0.98rem;}
-
-  /* entdecken: themen-chips */
-  .chip-row{
-    display:flex;
-    flex-wrap:wrap;
-    gap:12px;
-    margin-top:30px;
-  }
-  .chip{
-    font-family:'Inter', sans-serif;
-    font-size:0.86rem;
-    font-weight:500;
-    color:var(--sky-deep);
-    background:rgba(43,58,85,0.08);
-    padding:9px 20px;
-    border-radius:999px;
-    border:1px solid transparent;
-    cursor:pointer;
-    transition:background 0.2s ease, color 0.2s ease;
-  }
-  .chip:hover{background:rgba(43,58,85,0.14);}
-  .chip.active{
-    background:var(--sky-deep);
-    color:var(--white);
-  }
-  .event-empty{
-    margin-top:28px;
-    font-size:0.96rem;
-    color:var(--ink-soft);
-    font-style:italic;
-  }
-
-  /* vernetzen: connect-cards */
-  .connect-grid{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:20px;
-    margin-top:32px;
-  }
-  .connect-card{
-    background:var(--white);
-    border-radius:16px;
-    padding:26px 24px;
-    border:1px solid rgba(0,0,0,0.05);
-    display:flex;
-    flex-direction:column;
-    gap:10px;
-  }
-  .connect-card h3{
-    font-size:1.02rem;
-    color:var(--sky-deep);
-  }
-  .connect-card p{
-    font-size:0.9rem;
-    max-width:none;
-    margin:0;
-  }
-  .connect-badge{
-    align-self:flex-start;
-    font-size:0.72rem;
-    letter-spacing:0.05em;
-    text-transform:uppercase;
-    color:var(--ochre);
-    background:rgba(185,139,78,0.12);
-    padding:4px 10px;
-    border-radius:999px;
-    margin-top:auto;
-  }
-  @media (max-width:900px){
-    .connect-grid{grid-template-columns:1fr 1fr;}
-  }
-  @media (max-width:640px){
-    .connect-grid{grid-template-columns:1fr;}
-  }
-
-  /* einladung */
-  .invite-section{
-    background:var(--sky-deep);
-    color:var(--white);
-    border-radius:28px;
-    margin:0 20px;
-    padding:72px 40px;
-    text-align:center;
-  }
-  .invite-section .container{max-width:600px;}
-  .invite-section h2{color:var(--white);}
-  .invite-section p{color:rgba(255,255,255,0.82); margin:0 auto 6px; max-width:480px;}
-  .invite-section .tagline{
-    margin-top:30px;
-    font-family:'Fraunces', serif;
-    font-style:italic;
-    font-size:1.3rem;
-    color:var(--ochre-soft);
-  }
-
-  /* weiterführung */
-  .statement{
-    background:var(--paper-dim);
-    border-left:3px solid var(--ochre);
-    padding:34px 36px;
-    border-radius:4px;
-    margin-top:28px;
-  }
-  .statement p{color:var(--ink-soft);}
-
-  /* kontakt */
-  .contact-box{
-    margin-top:32px;
-    display:flex;
-    flex-wrap:wrap;
-    align-items:center;
-    gap:20px;
-  }
-
-  footer{
-    padding:50px 0 70px;
-    text-align:center;
-  }
-  footer .brand{
-    font-family:'Fraunces', serif;
-    font-size:1.2rem;
-    letter-spacing:0.02em;
-    margin-bottom:8px;
-  }
-  footer p{
-    margin:0 auto;
-    font-size:0.85rem;
-    color:var(--ink-soft);
-    opacity:0.7;
-  }
-
-  @media (max-width:640px){
-    .grid-2{grid-template-columns:1fr;}
-    section{padding:70px 0;}
-    .invite-section{margin:0 12px; padding:50px 26px;}
-    .container{padding:0 22px;}
-  }
-
-  @media (prefers-reduced-motion:reduce){
-    *{animation-duration:0.01ms !important; transition-duration:0.01ms !important;}
-    html{scroll-behavior:auto;}
-  }
-
-  :focus-visible{
-    outline:2px solid var(--ochre);
-    outline-offset:3px;
-  }
-
-  section[id]{scroll-margin-top:76px;}
-
-  /* ---------- NAV ---------- */
-  .site-nav{
-    position:fixed;
-    top:0; left:0; right:0;
-    z-index:100;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    padding:18px 28px;
-    background:transparent;
-    transition:background 0.35s ease, box-shadow 0.35s ease, padding 0.35s ease;
-  }
-  .site-nav.scrolled{
-    background:rgba(247,244,238,0.92);
-    backdrop-filter:blur(10px);
-    box-shadow:0 1px 0 rgba(34,37,43,0.08);
-    padding:12px 28px;
-  }
-  .site-nav .nav-brand{
-    font-family:'Fraunces', serif;
-    font-size:1.05rem;
-    letter-spacing:0.02em;
-    color:var(--white);
-    transition:color 0.35s ease;
-  }
-  .site-nav.scrolled .nav-brand{color:var(--ink);}
-  .site-nav .nav-links{
-    display:flex;
-    gap:26px;
-    list-style:none;
-  }
-  .site-nav .nav-links a{
-    font-size:0.88rem;
-    color:rgba(255,255,255,0.82);
-    transition:color 0.35s ease;
-  }
-  .site-nav.scrolled .nav-links a{color:var(--ink-soft);}
-  .site-nav .nav-links a:hover{color:var(--ochre-soft);}
-  .site-nav.scrolled .nav-links a:hover{color:var(--ochre);}
-  .nav-toggle{
-    display:none;
-    background:none;
-    border:none;
-    cursor:pointer;
-    color:var(--white);
-    font-size:1.4rem;
-    line-height:1;
-  }
-  .site-nav.scrolled .nav-toggle{color:var(--ink);}
-
-  @media (max-width:640px){
-    .site-nav .nav-links{
-      position:absolute;
-      top:100%; right:0; left:0;
-      flex-direction:column;
-      background:var(--paper);
-      padding:18px 28px;
-      gap:16px;
-      box-shadow:0 8px 20px rgba(0,0,0,0.08);
-      display:none;
-    }
-    .site-nav .nav-links.open{display:flex;}
-    .site-nav .nav-links a{color:var(--ink-soft) !important;}
-    .nav-toggle{display:block;}
-  }
-
-  /* ---------- AKTUELLES / EVENTS ---------- */
-  .event-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
-    gap:30px;
-    margin-top:44px;
-  }
-  .event-card{
-    background:var(--white);
-    border-radius:20px;
-    overflow:hidden;
-    border:1px solid rgba(0,0,0,0.05);
-    display:flex;
-    flex-direction:column;
-  }
-  .event-card .event-thumb{
-    height:200px;
-    background:linear-gradient(135deg, var(--sky-mid), var(--sky-deep));
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    color:rgba(255,255,255,0.65);
-    font-family:'Fraunces', serif;
-    font-style:italic;
-    font-size:0.85rem;
-    overflow:hidden;
-  }
-  .event-card .event-thumb img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    display:block;
-    cursor:zoom-in;
-  }
-
-  /* ---------- LIGHTBOX ---------- */
-  .lightbox-overlay{
-    position:fixed;
-    inset:0;
-    background:rgba(34,37,43,0.92);
-    display:none;
-    align-items:center;
-    justify-content:center;
-    padding:40px;
-    z-index:1000;
-  }
-  .lightbox-overlay.open{display:flex;}
-  .lightbox-overlay img{
-    max-width:90vw;
-    max-height:85vh;
-    border-radius:12px;
-    box-shadow:0 20px 60px rgba(0,0,0,0.5);
-  }
-  .lightbox-close{
-    position:absolute;
-    top:22px;
-    right:26px;
-    width:44px;
-    height:44px;
-    border-radius:50%;
-    border:none;
-    background:rgba(255,255,255,0.12);
-    color:var(--white);
-    font-size:1.5rem;
-    line-height:1;
-    cursor:pointer;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    transition:background 0.2s ease;
-  }
-  .lightbox-close:hover{background:rgba(255,255,255,0.24);}
-  @media (max-width:640px){
-    .lightbox-overlay{padding:20px;}
-    .lightbox-close{top:14px; right:14px;}
-  }
-  .event-card .event-body{
-    padding:28px 28px 30px;
-    flex:1;
-    display:flex;
-    flex-direction:column;
-  }
-  .event-card .event-date{
-    font-size:0.76rem;
-    letter-spacing:0.08em;
-    text-transform:uppercase;
-    color:var(--ochre);
-    font-weight:600;
-    margin-bottom:8px;
-  }
-  .event-card h3{
-    font-size:1.2rem;
-    margin-bottom:10px;
-    color:var(--ink);
-  }
-  .event-card p{
-    font-size:0.98rem;
-    margin-bottom:18px;
-    max-width:none;
-  }
-  .event-card .event-link{
-    margin-top:auto;
-    font-size:0.92rem;
-    font-weight:500;
-    color:var(--sky-deep);
-  }
-  .event-card .event-link:hover{color:var(--ochre);}
-  .event-more{
-    margin-top:30px;
-    text-align:center;
-  }
-
-  /* ---------- NEWSLETTER-BOX ---------- */
-  .newsletter-box{
-    margin-top:60px;
-    background:var(--paper-dim);
-    border-radius:22px;
-    padding:42px 44px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:32px;
-    flex-wrap:wrap;
-  }
-  .newsletter-text h3{
-    font-size:1.2rem;
-    margin-bottom:8px;
-    color:var(--ink);
-  }
-  .newsletter-text p{
-    font-size:0.98rem;
-    margin:0;
-    max-width:440px;
-  }
-  .newsletter-form{
-    display:flex;
-    gap:10px;
-    flex-wrap:wrap;
-  }
-  .newsletter-form input[type="email"]{
-    font-family:'Inter', sans-serif;
-    font-size:0.94rem;
-    padding:12px 16px;
-    border-radius:10px;
-    border:1px solid rgba(34,37,43,0.14);
-    min-width:220px;
-  }
-  .newsletter-form input[type="email"]:focus{
-    outline:none;
-    border-color:var(--ochre);
-    box-shadow:0 0 0 3px rgba(185,139,78,0.15);
-  }
-  @media (max-width:640px){
-    .newsletter-box{padding:26px 24px;}
-    .newsletter-form{width:100%;}
-    .newsletter-form input[type="email"]{flex:1;}
-  }
-
-  /* ---------- KONTAKTFORMULAR ---------- */
-  .contact-form{
-    margin-top:36px;
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:18px;
-    max-width:640px;
-  }
-  .form-field{
-    display:flex;
-    flex-direction:column;
-    gap:7px;
-  }
-  .form-field.full{grid-column:1 / -1;}
-  .form-field label{
-    font-size:0.82rem;
-    color:var(--ink-soft);
-    font-weight:500;
-  }
-  .form-field input,
-  .form-field select,
-  .form-field textarea{
-    font-family:'Inter', sans-serif;
-    font-size:0.96rem;
-    color:var(--ink);
-    background:var(--white);
-    border:1px solid rgba(34,37,43,0.14);
-    border-radius:10px;
-    padding:12px 14px;
-    resize:vertical;
-  }
-  .form-field textarea{min-height:120px;}
-  .form-field input:focus,
-  .form-field select:focus,
-  .form-field textarea:focus{
-    outline:none;
-    border-color:var(--ochre);
-    box-shadow:0 0 0 3px rgba(185,139,78,0.15);
-  }
-  .form-consent{
-    display:flex;
-    align-items:flex-start;
-    gap:10px;
-    font-size:0.86rem;
-    color:var(--ink-soft);
-  }
-  .form-consent input{margin-top:3px;}
-  .form-consent a{text-decoration:underline; text-underline-offset:2px;}
-  .form-submit{
-    grid-column:1 / -1;
-    display:flex;
-    align-items:center;
-    gap:18px;
-    flex-wrap:wrap;
-  }
-  .form-note{
-    font-size:0.82rem;
-    color:var(--ink-soft);
-  }
-  .form-status{
-    font-size:0.88rem;
-    color:var(--sky-deep);
-    display:none;
-  }
-  .form-status.visible{display:block;}
-  @media (max-width:640px){
-    .contact-form{grid-template-columns:1fr;}
-  }
-
-  /* ---------- FOOTER LINKS ---------- */
-  footer .footer-links{
-    margin-top:14px;
-    display:flex;
-    justify-content:center;
-    gap:18px;
-    flex-wrap:wrap;
-    font-size:0.82rem;
-  }
-  footer .footer-links a{color:var(--ink-soft); opacity:0.8;}
-  footer .footer-links a:hover{opacity:1; color:var(--ochre);}
-</style>
+<meta name="description" content="Ein offener, christlich geprägter Raum im Kanton Zug: für Begegnung, Hoffnung und christliches Leben mitten im Alltag.">
+<link rel="canonical" href="https://zugerhimmel.ch/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZUGERHIMMEL">
+<meta property="og:title" content="ZUGERHIMMEL – Raum für Glaube im Alltag">
+<meta property="og:description" content="Ein offener, christlich geprägter Raum im Kanton Zug: für Begegnung, Hoffnung und christliches Leben mitten im Alltag.">
+<meta property="og:url" content="https://zugerhimmel.ch/">
+<meta property="og:image" content="https://zugerhimmel.ch/assets/vorschau.jpg">
+<meta name="theme-color" content="#2B3A55">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="ZUGERHIMMEL – Anlässe" href="events-rss.xml">
+<link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="home">
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="top">
+  <nav class="wrap" aria-label="Hauptmenü">
+    <a class="brand" href="index.html">ZUGERHIMMEL</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+    <ul id="menu">
+      <li><a href="fragen.html">Fragen</a></li>
+      <li><a href="veranstaltungen.html">Kalender</a></li>
+      <li><a href="vernetzen.html">Vernetzen</a></li>
+      <li><a href="unternehmer.html">Unternehmer</a></li>
+      <li><a href="index.html#ueber">Über uns</a></li>
+      <li><a href="index.html#kontakt">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="inhalt">
 
-<nav class="site-nav" id="siteNav">
-  <a href="#" class="nav-brand">ZUGERHIMMEL</a>
-  <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen" aria-expanded="false">☰</button>
-  <ul class="nav-links" id="navLinks">
-    <li><a href="#ueber">Über ZUGERHIMMEL</a></li>
-    <li><a href="#entdecken">Entdecken</a></li>
-    <li><a href="#vernetzen">Vernetzen</a></li>
-    <li><a href="#mittragen">Mittragen</a></li>
-    <li><a href="#kontakt">Kontakt</a></li>
-  </ul>
-</nav>
-
-<div class="horizon-wrap">
-  <div class="horizon-bg"></div>
-  <div class="horizon-glow"></div>
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="eyebrow">Kanton Zug</div>
+<div class="hero">
+  <svg viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9C49C"/><stop offset=".3" stop-color="#A9B3BC"/><stop offset=".68" stop-color="#F7F4EE"/></linearGradient><linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8296AF"/><stop offset="1" stop-color="#C9BFAE"/></linearGradient></defs><path fill="url(#far)" opacity=".75" d="M0 300 60 262 110 280 170 232 215 262 260 240 330 285 420 262 500 292 590 268 660 292 740 262 1010 300 1060 262 1100 272 1130 226 1156 236 1180 196 1204 214 1226 172 1252 206 1276 190 1304 236 1340 222 1378 268 1440 284 1520 270 1600 292V400H0Z"/><path fill="#667A97" d="M560 392 660 352 730 322 790 280 826 262 862 226 884 214 906 222 940 256 985 268 1040 306 1110 332 1200 366 1290 392Z"/><path stroke="#667A97" stroke-width="3" d="M885 216V188"/><path fill="#4E6180" d="M900 398 1010 372 1130 360 1260 344 1390 326 1500 330 1600 316V410H900Z"/><path fill="#3D4F6D" d="M0 214 90 206 190 222 290 254 390 300 480 340 570 372 660 392 700 402H0Z"/><path fill="url(#lake)" d="M0 392H1600V600H0Z"/><path stroke="#FBF3E1" stroke-width="3" stroke-linecap="round" opacity=".55" d="M760 418h190"/><path stroke="#FBF3E1" stroke-width="3" stroke-linecap="round" opacity=".55" d="M980 432h150"/><path stroke="#FBF3E1" stroke-width="3" stroke-linecap="round" opacity=".55" d="M690 446h110"/><path stroke="#FBF3E1" stroke-width="3" stroke-linecap="round" opacity=".55" d="M1180 424h220"/><path stroke="#FBF3E1" stroke-width="3" stroke-linecap="round" opacity=".55" d="M820 468h260"/><path stroke="#FBF3E1" stroke-width="3" stroke-linecap="round" opacity=".55" d="M1240 474h170"/><path stroke="#FBF3E1" stroke-width="3" stroke-linecap="round" opacity=".55" d="M1040 506h240"/><path stroke="#FBF3E1" stroke-width="3" stroke-linecap="round" opacity=".55" d="M720 520h140"/><path stroke="#FBF3E1" stroke-width="3" stroke-linecap="round" opacity=".55" d="M1380 452h130"/><path fill="#26334C" d="M-10 446V386L18.0 356 46 386V446Z"/><path fill="#F3CF8E" d="M-1 396h6v9h-6z"/><path fill="#F3CF8E" d="M27 396h6v9h-6z"/><path fill="#F3CF8E" d="M-1 416h6v9h-6z"/><path fill="#F3CF8E" d="M27 416h6v9h-6z"/><path fill="#26334C" d="M43 446V368L74.0 342 105 368V446Z"/><path fill="#F3CF8E" d="M52 378h6v9h-6z"/><path fill="#F3CF8E" d="M52 398h6v9h-6z"/><path fill="#F3CF8E" d="M66 398h6v9h-6z"/><path fill="#F3CF8E" d="M80 418h6v9h-6z"/><path fill="#26334C" d="M102 446V394L127.0 358 152 394V446Z"/><path fill="#F3CF8E" d="M111 404h6v9h-6z"/><path fill="#F3CF8E" d="M125 404h6v9h-6z"/><path fill="#F3CF8E" d="M139 404h6v9h-6z"/><path fill="#F3CF8E" d="M111 424h6v9h-6z"/><path fill="#F3CF8E" d="M139 424h6v9h-6z"/><path fill="#26334C" d="M149 446V378L174.0 352 199 378V446Z"/><path fill="#F3CF8E" d="M172 428h6v9h-6z"/><path fill="#F3CF8E" d="M186 428h6v9h-6z"/><path fill="#31415F" d="M196 446V386L221.0 360 246 386V446Z"/><path fill="#F3CF8E" d="M205 416h6v9h-6z"/><path fill="#F3CF8E" d="M233 416h6v9h-6z"/><path fill="#26334C" d="M243 446V386L274.0 356 305 386V446Z"/><path fill="#F3CF8E" d="M252 416h6v9h-6z"/><path fill="#31415F" d="M302 446V378L330.0 342 358 378V446Z"/><path fill="#F3CF8E" d="M325 428h6v9h-6z"/><path fill="#31415F" d="M355 446V378L386.0 342 417 378V446Z"/><path fill="#F3CF8E" d="M378 388h6v9h-6z"/><path fill="#F3CF8E" d="M364 408h6v9h-6z"/><path fill="#F3CF8E" d="M364 428h6v9h-6z"/><path fill="#F3CF8E" d="M378 428h6v9h-6z"/><path fill="#26334C" d="M414 446V368L445.0 338 476 368V446Z"/><path fill="#F3CF8E" d="M423 378h6v9h-6z"/><path fill="#F3CF8E" d="M437 378h6v9h-6z"/><path fill="#F3CF8E" d="M451 378h6v9h-6z"/><path fill="#F3CF8E" d="M423 398h6v9h-6z"/><path fill="#26334C" d="M473 446V386L504.0 360 535 386V446Z"/><path fill="#F3CF8E" d="M482 396h6v9h-6z"/><path fill="#F3CF8E" d="M496 396h6v9h-6z"/><path fill="#F3CF8E" d="M510 396h6v9h-6z"/><path fill="#F3CF8E" d="M510 416h6v9h-6z"/><path fill="#31415F" d="M532 446V386L554.0 356 576 386V446Z"/><path fill="#F3CF8E" d="M555 396h6v9h-6z"/><path fill="#F3CF8E" d="M541 416h6v9h-6z"/><path fill="#31415F" d="M573 446V382L595.0 346 617 382V446Z"/><path fill="#F3CF8E" d="M582 392h6v9h-6z"/><path fill="#F3CF8E" d="M596 392h6v9h-6z"/><path fill="#F3CF8E" d="M596 412h6v9h-6z"/><path fill="#31415F" d="M614 446V408L639.0 382 664 408V446Z"/><path fill="#F3CF8E" d="M623 418h6v9h-6z"/><path fill="#F3CF8E" d="M637 418h6v9h-6z"/><path fill="#F3CF8E" d="M651 418h6v9h-6z"/><path fill="#26334C" d="M661 446V400L683.0 364 705 400V446Z"/><path fill="#26334C" d="M318 446V312L333 236 348 312V446Z"/><path stroke="#26334C" stroke-width="3" d="M333 240V222M327 228h12"/><path fill="#F3CF8E" d="M329 326h8v14h-8z"/><g><path fill="#1F2B42" d="M536 446V286H596V446Z"/><path fill="#1F2B42" d="M530 288 548 214H584L602 288Z"/>
+<path fill="#1F2B42" d="M556 216V196H576V216Z"/><path fill="#1F2B42" d="M552 198 566 158 580 198Z"/><path stroke="#1F2B42" stroke-width="2.5" d="M566 160V144"/>
+<path fill="#5C82B0" d="M540 280 549 242H556L549 280ZM558 280 562 242H570L570 280ZM580 280 576 242H583L592 280Z"/>
+<circle cx="566" cy="316" r="19" fill="#F6E3BC"/><circle cx="566" cy="316" r="19" fill="none" stroke="#B98B4E" stroke-width="3"/><path stroke="#1F2B42" stroke-width="3" stroke-linecap="round" d="M566 316V303M566 316 575 321"/>
+<path fill="#F3CF8E" d="M561 352h10v15h-10zM561 384h10v15h-10z"/><path fill="#5C82B0" d="M552 446V424a14 14 0 0 1 28 0V446Z"/></g><path fill="#1F2B42" d="M0 440H712Q730 441 736 452L742 462H0Z"/><path stroke="#1F2B42" stroke-width="4" d="M632 446V414"/><circle cx="632" cy="410" r="17" fill="#1F2B42"/><path stroke="#1F2B42" stroke-width="4" d="M664 446V414"/><circle cx="664" cy="410" r="20" fill="#1F2B42"/><path stroke="#1F2B42" stroke-width="4" d="M698 446V414"/><circle cx="698" cy="410" r="15" fill="#1F2B42"/><path stroke="#F3CF8E" stroke-width="4" stroke-linecap="round" opacity=".5" d="M106 476h28M111 490h18M115 504h10"/><path stroke="#F3CF8E" stroke-width="4" stroke-linecap="round" opacity=".5" d="M236 476h28M241 490h18M245 504h10"/><path stroke="#F3CF8E" stroke-width="4" stroke-linecap="round" opacity=".5" d="M396 476h28M401 490h18M405 504h10"/><path stroke="#F3CF8E" stroke-width="4" stroke-linecap="round" opacity=".5" d="M552 476h28M557 490h18M561 504h10"/><path stroke="#F3CF8E" stroke-width="4" stroke-linecap="round" opacity=".5" d="M636 476h28M641 490h18M645 504h10"/><path fill="#26334C" d="M742 470H1002V477H742ZM770 477h6v26h-6zM850 477h6v26h-6zM930 477h6v26h-6zM988 477h6v26h-6z" transform="translate(-14 -14)"/><circle cx="872" cy="426" r="5" fill="#1F2B42"/><path fill="#1F2B42" d="M866 456V439a6 6 0 0 1 12 0V456Z"/><circle cx="888" cy="429" r="5" fill="#1F2B42"/><path fill="#1F2B42" d="M882 456V442a6 6 0 0 1 12 0V456Z"/><circle cx="934" cy="425" r="5" fill="#1F2B42"/><path fill="#1F2B42" d="M928 456V438a6 6 0 0 1 12 0V456Z"/><circle cx="950" cy="432" r="5" fill="#1F2B42"/><path fill="#1F2B42" d="M944 456V445a6 6 0 0 1 12 0V456Z"/><circle cx="966" cy="426" r="5" fill="#1F2B42"/><path fill="#1F2B42" d="M960 456V439a6 6 0 0 1 12 0V456Z"/></svg>
+  <div class="wrap">
     <h1>ZUGERHIMMEL</h1>
-    <div class="claim">Raum für Glaube im Alltag</div>
-    <p class="lead">Ein offener, christlich geprägter Raum im Kanton Zug – für Begegnung, Hoffnung und christliches Leben mitten im Alltag.</p>
-    <p class="lead dim">ZUGERHIMMEL ist keine Kirche, kein Programm und kein Netzwerk im klassischen Sinn. Wir schaffen Raum, damit Menschen, Ideen und Engagement miteinander in Verbindung kommen.</p>
-    <div class="cta-row">
-      <a class="btn btn-primary" href="#kontakt">Gespräch &amp; Orientierung</a>
-      <a class="btn btn-ghost" href="#entdecken">Veranstaltungen &amp; Angebote</a>
-      <a class="btn btn-ghost" href="#mittragen">Mitwirken &amp; Unterstützen</a>
+    <p class="claim">Raum für Glaube im Alltag</p>
+    <p>Ein offener, christlich geprägter Raum im Kanton Zug – für Begegnung, Hoffnung und christliches Leben mitten im Alltag.</p>
+    <div class="acts">
+      <a class="btn btn-main" href="fragen.html">Ich habe Fragen</a>
+      <a class="btn btn-line" href="veranstaltungen.html">Was läuft in Zug?</a>
+      <a class="btn btn-line" href="#mittragen">Ich möchte beitragen</a>
     </div>
-    <div class="scroll-hint">Scrollen ↓</div>
-  </section>
+  </div>
+</div>
 
-  <!-- ÜBER ZUGERHIMMEL: VISION & AUFTRAG -->
-  <section class="tight" id="ueber">
-    <div class="container fade-in">
-      <div class="eyebrow-mark">Über ZUGERHIMMEL</div>
+<section id="ueber">
+  <div class="wrap">
+    <div class="two">
       <h2>Wo Himmel und Alltag einander nahekommen</h2>
-      <p><strong>Vision:</strong> ZUGERHIMMEL ist ein offener, christlich geprägter Raum im Kanton Zug, der Menschen, Initiativen, Kultur, Unternehmertum und Glauben miteinander verbindet.</p>
-      <p><strong>Auftrag:</strong> Wir schaffen Sichtbarkeit, fördern Begegnungen und vernetzen Menschen, die christliche Werte im Alltag leben.</p>
-      <p>Wir glauben, dass christlicher Glaube dort Kraft entfaltet, wo Himmel und Alltag einander nahekommen. Nicht nur in Veranstaltungen oder Worten, sondern in Beziehungen, Entscheidungen, Kultur, Verantwortung und im ganz normalen Leben.</p>
-      <p>ZUGERHIMMEL möchte diesen Raum öffnen: still, verbindend und offen – für Menschen mit Glauben, Fragen oder der Sehnsucht nach Sinn.</p>
-    </div>
-  </section>
-
-  <!-- WAS IST / IST NICHT -->
-  <section class="tight">
-    <div class="container fade-in">
-      <div class="eyebrow-mark">Einordnung</div>
-      <h2>Was ZUGERHIMMEL ist – und was nicht</h2>
-      <div class="grid-2">
-        <div class="card yes">
-          <h3>ZUGERHIMMEL ist …</h3>
-          <ul>
-            <li>ein verbindender Raum im Kanton Zug</li>
-            <li>offen für unterschiedliche Prägungen</li>
-            <li>christlich im Kern, respektvoll in der Haltung</li>
-            <li>lokal verankert, alltagsnah gedacht</li>
-          </ul>
-        </div>
-        <div class="card no">
-          <h3>ZUGERHIMMEL ist nicht …</h3>
-          <ul>
-            <li>eine Gemeinde</li>
-            <li>ein Event-Kalender für alles</li>
-            <li>eine Bühne oder Werbeplattform</li>
-            <li>ein geschlossenes Netzwerk</li>
-          </ul>
-        </div>
+      <div>
+        <p class="lead">Wir glauben, dass christlicher Glaube dort Kraft entfaltet, wo Himmel und Alltag einander nahekommen. Nicht nur in Veranstaltungen oder Worten, sondern in Beziehungen, Entscheidungen, Kultur, Verantwortung und im ganz normalen Leben.</p>
+        <p>ZUGERHIMMEL verbindet Menschen, Initiativen, Kultur, Unternehmertum und Glauben im Kanton Zug. Wir machen sichtbar, was da ist, und fördern Begegnungen: still, verbindend und offen – für Menschen mit Glauben, Fragen oder der Sehnsucht nach Sinn.</p>
       </div>
     </div>
-  </section>
-
-  <!-- ENTDECKEN: VERANSTALTUNGEN, FLYER, INITIATIVEN, KULTUR -->
-  <section id="entdecken">
-    <div class="container fade-in">
-      <div class="eyebrow-mark">Entdecken</div>
-      <h2>Veranstaltungen, Kultur &amp; Initiativen</h2>
-      <p>Eine kleine Auswahl an Begegnungen, Anlässen und Anliegen – kuratiert, nicht vollständig.</p>
-      <div class="chip-row" id="chipRow">
-        <button type="button" class="chip active" data-category="alle">Alle</button>
-        <button type="button" class="chip" data-category="Veranstaltungen">Veranstaltungen</button>
-        <button type="button" class="chip" data-category="Flyer">Flyer</button>
-        <button type="button" class="chip" data-category="Initiativen">Initiativen</button>
-        <button type="button" class="chip" data-category="Kultur">Kultur</button>
+    <div class="is">
+      <div>
+        <h3>ZUGERHIMMEL ist</h3>
+        <ul><li>ein offener Raum für Menschen mit Fragen</li><li>ein Kalender für christliche Anlässe in Zug</li><li>offen für unterschiedliche Prägungen</li><li>christlich im Kern, respektvoll in der Haltung</li></ul>
       </div>
-      <p class="event-empty" id="eventEmpty" style="display:none;">In dieser Kategorie sind aktuell noch keine Einträge – schau bald wieder vorbei.</p>
-      <div class="event-grid" id="eventGrid">
-        <!-- Wird automatisch aus events.json befüllt, siehe Script am Seitenende -->
-        <div class="event-card">
-          <div class="event-thumb"><img src="assets/20260920_eidg_dank_buss_bettag.png" alt="Eidgenössischer Dank-, Buss- und Bettag – Flyer"></div>
-          <div class="event-body">
-            <div class="event-date">20. September 2026 · 15.00 Uhr</div>
-            <h3>Eidgenössischer Dank-, Buss- und Bettag</h3>
-            <p>Gemeinsames Danken, Busse tun und Beten für unser Land – im Kanton Zug hinter dem Regierungsgebäude Zug.</p>
-            <a class="event-link" href="assets/20260920_eidg_dank_buss_bettag.png" target="_blank" rel="noopener">Flyer ansehen →</a>
-          </div>
-        </div>
-      </div>
-      <div class="event-more"><button type="button" id="showAllEvents" class="btn btn-primary" style="background:var(--ochre); color:white; border:none; cursor:pointer;">Alle Veranstaltungen ansehen</button></div>
-
-      <!-- ---------- NEWSLETTER-ANMELDUNG FÜR VERANSTALTUNGEN ---------- -->
-      <!--
-        Anbindung an Brevo (ehem. Sendinblue), kostenloser Plan:
-        1. Bei Brevo ein Konto erstellen, eine Liste "ZUGERHIMMEL Veranstaltungen" anlegen.
-        2. Unter "Formulare" ein einfaches Anmeldeformular erstellen und den generierten
-           HTML-Code hier einsetzen (bzw. die action-URL und den input-name unten anpassen).
-        3. Unter "Automatisierungen" eine RSS-Kampagne einrichten, die auf die Feed-URL
-           https://zugerhimmel.ch/events-rss.xml zeigt. Brevo prüft diese Datei automatisch
-           und verschickt bei neuen Einträgen selbstständig eine E-Mail an die Liste.
-        Der Feed events-rss.xml wird automatisch per GitHub Action aus events.json erzeugt,
-        sobald du events.json aktualisierst und pushst (siehe .github/workflows/build-rss.yml).
-      -->
-      <div class="newsletter-box">
-        <div class="newsletter-text">
-          <h3>Keine Veranstaltung mehr verpassen</h3>
-          <p>Trag dich ein und du erhältst automatisch eine Nachricht, sobald ein neuer Anlass online ist.</p>
-        </div>
-        <form class="newsletter-form" action="https://xxxxx.sibforms.com/serve/MUIxxxxxx" method="POST" target="_blank">
-          <input type="email" name="EMAIL" placeholder="Deine E-Mail-Adresse" required autocomplete="email">
-          <button type="submit" class="btn btn-primary" style="background:var(--ochre); color:white; box-shadow:none; border:none; cursor:pointer;">Anmelden</button>
-        </form>
+      <div>
+        <h3>ZUGERHIMMEL ist nicht</h3>
+        <ul><li>eine Gemeinde</li><li>eine Bühne für Einzelne</li><li>ein geschlossenes Netzwerk</li></ul>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- VERNETZEN: GEMEINDEN, GEBET, PROJEKTE, UNTERNEHMER -->
-  <section class="tight" id="vernetzen">
-    <div class="container fade-in">
-      <div class="eyebrow-mark">Vernetzen</div>
-      <h2>Gemeinden, Gebet &amp; Unternehmer im Kanton Zug</h2>
-      <p>ZUGERHIMMEL verbindet Menschen und Initiativen im Kanton Zug – nicht als Verzeichnis, sondern als Raum für echte Begegnung.</p>
-      <div class="connect-grid">
-        <div class="connect-card">
-          <h3>Gemeinden</h3>
-          <p>Christliche Gemeinden im Kanton Zug im Überblick – Kontakt und Angebote auf einen Blick.</p>
-          <span class="connect-badge">in Aufbau</span>
-        </div>
-        <div class="connect-card">
-          <h3>Gebetsangebote</h3>
-          <p>Gebetstreffen und -anliegen im Kanton – für alle, die gemeinsam beten möchten.</p>
-          <span class="connect-badge">in Aufbau</span>
-        </div>
-        <div class="connect-card">
-          <h3>Projekte</h3>
-          <p>Initiativen aus Kultur, Sozialem, Jugend und Gemeinschaft, die Unterstützung suchen oder anbieten.</p>
-          <span class="connect-badge">in Aufbau</span>
-        </div>
-        <div class="connect-card">
-          <h3>Unternehmer</h3>
-          <p>Kein Firmenverzeichnis, keine Sponsorenseite – sondern Menschen, die ihren Glauben im Alltag als Unternehmer:in leben. Mit Portraits und einem kleinen Unternehmer-Frühstück, zwei bis drei Mal im Jahr.</p>
-          <span class="connect-badge">in Aufbau</span>
-        </div>
-      </div>
-      <p style="margin-top:28px;">Möchtest du eine Gemeinde, ein Projekt oder ein Unternehmer-Portrait vorschlagen? <a href="#kontakt" style="text-decoration:underline; color:var(--sky-deep);">Melde dich bei uns.</a></p>
-    </div>
-  </section>
+<section id="entdecken" class="dim">
+  <div class="wrap">
+    <h2>Was als Nächstes stattfindet</h2>
+    <p class="lead">Christliche Anlässe im Kanton Zug auf einen Blick, von verschiedenen Gemeinden und Initiativen.</p>
+    <ul class="events" data-events="5"><li class="note">Die Anlässe werden geladen. Bleibt die Liste leer, aktiviere JavaScript oder schreib an kontakt@zugerhimmel.ch.</li></ul>
+    <a class="btn btn-dark" href="veranstaltungen.html">Zum Kalender</a>
+  </div>
+</section>
 
-  <!-- EINE EINLADUNG -->
-  <section>
-    <div class="invite-section fade-in">
-      <div class="container">
-        <div class="eyebrow-mark" style="justify-content:center; color:var(--ochre-soft);">Eine Einladung</div>
-        <h2>Für Übergänge. Für Begegnungen.</h2>
-        <p>Vielleicht bist du neu in Zug.</p>
-        <p>Vielleicht trägst du Fragen.</p>
-        <p>Vielleicht lebst du deinen Glauben schon lange – eher leise.</p>
-        <p style="margin-top:22px;">ZUGERHIMMEL ist da für Übergänge. Für Begegnungen. Für Hoffnung, die Anschluss findet.</p>
-        <div class="tagline">ZUGERHIMMEL – zwischen Himmel und Alltag.</div>
-      </div>
-    </div>
-  </section>
+<section id="newsletter" class="night">
+  <div class="wrap mail">
+    <div><h2>Das läuft in Zug</h2><p>Statt jede Webseite einzeln abzusuchen: Einmal im Monat bekommst du die wichtigsten christlichen Anlässe im Kanton Zug in einer E-Mail.</p></div>
+    <form action="https://formsubmit.co/kontakt@zugerhimmel.ch" method="POST" aria-label="Newsletter abonnieren">
+      <!-- Übergang zu Brevo: siehe README, Abschnitt «Newsletter» -->
+      <input type="hidden" name="_subject" value="Newsletter-Anmeldung über zugerhimmel.ch">
+      <input type="hidden" name="_next" value="https://zugerhimmel.ch/danke.html">
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label>Deine E-Mail<input id="n-mail" type="email" name="email" required autocomplete="email"></label>
+      <label class="ok"><input id="n-ok" type="checkbox" name="Newsletter" value="Ja" required><span>Ja, ich möchte den Newsletter erhalten. Abmelden kann ich mich jederzeit. <a href="datenschutz.html">Datenschutz</a></span></label>
+      <div><button class="btn btn-main" type="submit">Newsletter abonnieren</button></div>
+    </form>
+  </div>
+</section>
 
-  <!-- WEITERFÜHRUNG -->
-  <section>
-    <div class="container fade-in">
-      <div class="eyebrow-mark">Ein Wort zur Weiterführung</div>
-      <h2>Derselbe Name, ein neuer Anfang</h2>
-      <p>Der Name ZUGERHIMMEL steht seit Jahren für das Anliegen, Christinnen und Christen im Kanton Zug miteinander zu verbinden und christliches Leben sichtbar zu machen.</p>
-      <div class="statement">
-        <p>Der bisherige Trägerverein wurde aufgelöst. Für das Engagement und die geleistete Arbeit über all die Jahre gebührt allen Beteiligten grosser Dank. Die Plattform wird seither privat weitergeführt, bewusst ohne neue Vereinsstruktur.</p>
-      </div>
-      <p style="margin-top:22px;">ZUGERHIMMEL wird nun neu aufgebaut. Nicht als direkte Fortführung, sondern als bewusster Neuanfang mit dem gleichen Herz für Einheit und Hoffnung – und mit einem neuen Fokus auf Begegnung, Beziehung und Glauben im Alltag.</p>
+<section id="vernetzen">
+  <div class="wrap">
+    <h2>Menschen, die du hier findest</h2>
+    <p class="lead">ZUGERHIMMEL lädt ein, ohne zu verpflichten. Du darfst einfach da sein, entdecken oder mitgestalten.</p>
+    <ul class="ways">
+      <li><h3>Gemeinden</h3><p>Kirchen und Gemeinschaften von Baar bis Rotkreuz, mit Link zu ihren Gottesdiensten und Angeboten.</p><a href="vernetzen.html#gemeinden">Gemeinden ansehen</a></li>
+      <li><h3>Gebet</h3><p>Am See, im Ländli, in Müttergruppen: Orte, an denen Menschen im Kanton gemeinsam beten.</p><a href="vernetzen.html#gebet">Gebetsorte ansehen</a></li>
+      <li><h3>Projekte</h3><p>Initiativen aus Kultur, Sozialem, Jugend und Gemeinschaft, die Unterstützung suchen oder anbieten.</p><a href="vernetzen.html#projekte">Mehr zu Projekten</a></li>
+      <li><h3>Unternehmer</h3><p>Christinnen und Christen, die einen Betrieb führen, stellen sich und ihre Firma vor.</p><a href="unternehmer.html">Zu den Unternehmern</a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="antwort" class="me dim">
+  <div class="wrap">
+    <h2>Wer dir antwortet</h2>
+    <!-- Foto von Michael hier einsetzen, sobald vorhanden -->
+    <blockquote><p>Ich bin Michael. Überall hängen Plakate mit grossen Fragen. Wer danach Antworten oder Gleichgesinnte sucht, findet oft nicht weiter. Darum gibt es ZUGERHIMMEL: ein offener Raum für alle, die Fragen haben oder die Nähe zu Jesus suchen.</p></blockquote>
+    <p class="who">Michael Steiner, Hünenberg. Vielleicht bist du neu in Zug, vielleicht trägst du Fragen, vielleicht lebst du deinen Glauben schon lange – eher leise. Schreib mir, ich antworte dir persönlich.</p>
+    <a class="btn btn-dark" href="#gespraech">Michael schreiben</a>
+  </div>
+</section>
+
+<section id="weiterfuehrung">
+  <div class="wrap two">
+    <h2>Derselbe Name, ein neuer Anfang</h2>
+    <div>
+      <p class="lead">Der Name ZUGERHIMMEL steht seit Jahren für das Anliegen, Christinnen und Christen im Kanton Zug miteinander zu verbinden und christliches Leben sichtbar zu machen.</p>
+      <p>Der bisherige Trägerverein wurde aufgelöst. Für das Engagement und die geleistete Arbeit über all die Jahre gebührt allen Beteiligten grosser Dank. Die Plattform wird seither privat weitergeführt, bewusst ohne neue Vereinsstruktur.</p>
+      <p>Jetzt wird ZUGERHIMMEL neu aufgebaut: nicht als direkte Fortführung, sondern als bewusster Neuanfang mit dem gleichen Herz für Einheit und Hoffnung – und mit einem neuen Fokus auf Begegnung, Beziehung und Glauben im Alltag.</p>
       <p>Der Name bleibt, weil er trägt. Die Form ist neu, weil sich Bedürfnisse, Menschen und Kontexte verändert haben.</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- MITTRAGEN & KONTAKT -->
-  <section id="mittragen">
-    <div class="container fade-in">
-      <div class="eyebrow-mark">Mittragen &amp; Kontakt</div>
-      <h2 id="kontakt">Raum öffnen, gemeinsam</h2>
+<section id="mittragen" class="dim">
+  <div class="wrap two">
+    <div>
+      <h2>Raum öffnen, gemeinsam</h2>
       <p>ZUGERHIMMEL lebt von Menschen, die Raum öffnen: für Gespräche, für Begegnung, für Verantwortung im Alltag.</p>
-      <p>Wenn du mitdenken, mittragen oder Kontakt aufnehmen möchtest, freuen wir uns über deine Nachricht.</p>
-
-      <!--
-        Formular-Versand ohne eigenes Backend über formsubmit.co:
-        1. E-Mail-Adresse unten bei "action" durch die echte Zieladresse ersetzen.
-        2. Nach dem ersten Testversand kommt eine Bestätigungs-Mail von formsubmit.co – dort
-           einmalig aktivieren, danach funktionieren alle weiteren Anfragen automatisch.
-        Alternative: eigenes Backend, Netlify Forms, oder ein anderer Formular-Dienst.
-      -->
-      <form class="contact-form" action="https://formsubmit.co/kontakt@zugerhimmel.ch" method="POST">
-        <input type="hidden" name="_subject" value="Neue Nachricht über zugerhimmel.ch">
-        <input type="hidden" name="_template" value="table">
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-
-        <div class="form-field">
-          <label for="name">Name</label>
-          <input type="text" id="name" name="Name" required autocomplete="name">
-        </div>
-        <div class="form-field">
-          <label for="email">E-Mail</label>
-          <input type="email" id="email" name="E-Mail" required autocomplete="email">
-        </div>
-        <div class="form-field full">
-          <label for="anliegen">Anliegen</label>
-          <select id="anliegen" name="Anliegen">
-            <option>Ich suche das Gespräch</option>
-            <option>Ich möchte mitdenken / mittragen</option>
-            <option>Frage zu einem Angebot oder Anlass</option>
-            <option>Sonstiges</option>
-          </select>
-        </div>
-        <div class="form-field full">
-          <label for="nachricht">Nachricht</label>
-          <textarea id="nachricht" name="Nachricht" required></textarea>
-        </div>
-        <div class="form-field full">
-          <label class="form-consent" for="consent">
-            <input type="checkbox" id="consent" name="Einwilligung" required>
-            <span>Ich bin einverstanden, dass meine Angaben zur Bearbeitung dieser Anfrage gespeichert werden. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span>
-          </label>
-        </div>
-        <div class="form-submit">
-          <button type="submit" class="btn btn-primary" style="background:var(--ochre); color:white; box-shadow:none; border:none; cursor:pointer;">Nachricht senden</button>
-          <span class="form-note">oder direkt per <a href="mailto:kontakt@zugerhimmel.ch" style="text-decoration:underline;">kontakt@zugerhimmel.ch</a></span>
-        </div>
-      </form>
+      <p>Stell eine Frage, melde einen Anlass, stell eine Initiative vor oder denk mit. Deine Nachricht liest und beantwortet Michael Steiner.</p>
+      <p>Lieber direkt? <a href="mailto:kontakt@zugerhimmel.ch">kontakt@zugerhimmel.ch</a></p>
     </div>
-  </section>
-
-  <footer>
-    <div class="brand">ZUGERHIMMEL</div>
-    <p>zugerhimmel.ch · Raum für Glaube im Alltag</p>
-    <div class="footer-links">
-      <a href="impressum.html">Impressum</a>
-      <a href="datenschutz.html">Datenschutz</a>
-    </div>
-  </footer>
-
-</div>
-
-<!-- Lightbox-Overlay für vergrösserte Bildansicht (muss VOR dem Script stehen) -->
-<div class="lightbox-overlay" id="lightboxOverlay">
-  <button class="lightbox-close" id="lightboxClose" aria-label="Schliessen">×</button>
-  <img id="lightboxImg" src="" alt="">
-</div>
-
-<script>
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-      }
-    });
-  }, { threshold: 0.15 });
-
-  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-
-  // Nav: solid background after scrolling past hero
-  const nav = document.getElementById('siteNav');
-  const onScroll = () => {
-    if (window.scrollY > 60){ nav.classList.add('scrolled'); }
-    else { nav.classList.remove('scrolled'); }
-  };
-  window.addEventListener('scroll', onScroll);
-  onScroll();
-
-  // Nav: mobile menu toggle
-  const navToggle = document.getElementById('navToggle');
-  const navLinks = document.getElementById('navLinks');
-  navToggle.addEventListener('click', () => {
-    const isOpen = navLinks.classList.toggle('open');
-    navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-  });
-  navLinks.querySelectorAll('a').forEach(a => {
-    a.addEventListener('click', () => {
-      navLinks.classList.remove('open');
-      navToggle.setAttribute('aria-expanded', 'false');
-    });
-  });
-
-  // ---------- VERANSTALTUNGEN: laden, anzeigen, filtern ----------
-  // Neue Anlässe: einfach einen Eintrag in events.json ergänzen und pushen –
-  // die Karte hier UND der RSS-Feed (für den Newsletter) aktualisieren sich automatisch.
-  const eventGrid = document.getElementById('eventGrid');
-  const eventEmpty = document.getElementById('eventEmpty');
-  let allEvents = [];
-
-  function renderEvents(list){
-    if (!list.length){
-      eventGrid.innerHTML = '';
-      eventEmpty.style.display = 'block';
-      return;
-    }
-    eventEmpty.style.display = 'none';
-    eventGrid.innerHTML = list.map(ev => `
-      <div class="event-card">
-        <div class="event-thumb">${ev.image ? `<img src="${ev.image}" alt="${ev.title}">` : 'Bild'}</div>
-        <div class="event-body">
-          <div class="event-date">${ev.dateLabel || ''}</div>
-          <h3>${ev.title}</h3>
-          <p>${ev.summary || ''}</p>
-          <a class="event-link" href="${ev.link || '#'}" target="_blank" rel="noopener">Mehr erfahren →</a>
-        </div>
-      </div>
-    `).join('');
-  }
-
-  fetch('events.json')
-    .then(res => res.ok ? res.json() : Promise.reject())
-    .then(events => {
-      if (!Array.isArray(events) || events.length === 0) return;
-      allEvents = [...events].sort((a, b) => new Date(a.date) - new Date(b.date));
-      renderEvents(allEvents);
-    })
-    .catch(() => { /* Fällt auf den fest hinterlegten Inhalt zurück, falls events.json fehlt */ });
-
-  // Filter-Chips: klick filtert die Liste nach Kategorie
-  const chipRow = document.getElementById('chipRow');
-
-  function setActiveCategory(category){
-    chipRow.querySelectorAll('.chip').forEach(c => {
-      c.classList.toggle('active', c.dataset.category === category);
-    });
-    if (category === 'alle'){
-      renderEvents(allEvents);
-    } else {
-      renderEvents(allEvents.filter(ev => ev.category === category));
-    }
-  }
-
-  chipRow.addEventListener('click', (e) => {
-    const chip = e.target.closest('.chip');
-    if (!chip) return;
-    setActiveCategory(chip.dataset.category);
-  });
-
-  // "Alle Veranstaltungen ansehen": setzt den Filter zurück, ohne die Seite zu verlassen
-  document.getElementById('showAllEvents').addEventListener('click', () => {
-    setActiveCategory('alle');
-  });
-
-  // Lightbox: Klick auf ein Event-Bild öffnet es vergrössert.
-  // Funktioniert automatisch auch für Bilder, die per events.json dynamisch geladen werden.
-  const lightboxOverlay = document.getElementById('lightboxOverlay');
-  const lightboxImg = document.getElementById('lightboxImg');
-
-  function openLightbox(src, alt){
-    lightboxImg.src = src;
-    lightboxImg.alt = alt || '';
-    lightboxOverlay.classList.add('open');
-  }
-  function closeLightbox(){
-    lightboxOverlay.classList.remove('open');
-    lightboxImg.src = '';
-  }
-
-  document.body.addEventListener('click', (e) => {
-    const img = e.target.closest('.event-thumb img');
-    if (img) openLightbox(img.src, img.alt);
-  });
-  document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
-  lightboxOverlay.addEventListener('click', (e) => {
-    if (e.target === lightboxOverlay) closeLightbox();
-  });
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeLightbox();
-  });
-</script>
-
+    <!-- Versand über formsubmit.co. Einmalig aktivieren: siehe README, Abschnitt «Vor dem Start». -->
+    <form id="kontakt" action="https://formsubmit.co/kontakt@zugerhimmel.ch" method="POST" aria-label="Kontaktformular">
+      <input type="hidden" name="_subject" value="Neue Nachricht über zugerhimmel.ch">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://zugerhimmel.ch/danke.html">
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label>Name<input id="f-name" type="text" name="Name" required autocomplete="name"></label>
+      <label>E-Mail<input id="f-mail" type="email" name="email" required autocomplete="email"></label>
+      <label class="full">Anliegen<select id="f-anliegen" name="Anliegen">
+        <option>Ich habe Fragen und suche das Gespräch</option><option>Ich möchte einen Anlass melden</option><option>Ich möchte mitdenken oder eine Initiative vorstellen</option><option>Ich möchte mein Unternehmen vorstellen</option><option>Etwas anderes</option>
+      </select></label>
+      <label class="full">Nachricht<textarea id="f-text" name="Nachricht" required></textarea></label>
+      <label class="full ok"><input id="f-ok" type="checkbox" name="Einwilligung" value="Ja" required><span>Ich bin einverstanden, dass meine Angaben zur Bearbeitung dieser Anfrage gespeichert werden. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span></label>
+      <div class="full"><button class="btn btn-dark" type="submit">Nachricht senden</button></div>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div><a class="brand" href="index.html">ZUGERHIMMEL</a><p>Raum für Glaube im Alltag</p></div>
+    <ul>
+      <li><a href="mailto:kontakt@zugerhimmel.ch">kontakt@zugerhimmel.ch</a></li>
+      <li><a href="impressum.html">Impressum</a></li>
+      <li><a href="datenschutz.html">Datenschutz</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="js/main.js"></script>
 </body>
 </html>

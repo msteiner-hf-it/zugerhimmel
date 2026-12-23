@@ -1,120 +1,67 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de-CH">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Impressum – ZUGERHIMMEL</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --sky-deep:#2B3A55;
-    --sky-mid:#4E6180;
-    --sky-light:#A9C0D6;
-    --ochre:#B98B4E;
-    --ochre-soft:#D9BD93;
-    --paper:#F7F4EE;
-    --paper-dim:#EFEAE0;
-    --ink:#22252B;
-    --ink-soft:#585B62;
-    --white:#FFFFFF;
-  }
-  *{box-sizing:border-box;margin:0;padding:0;}
-  body{
-    font-family:'Inter', sans-serif;
-    color:var(--ink);
-    line-height:1.7;
-    background:var(--paper);
-  }
-  h1,h2{font-family:'Fraunces', serif; font-weight:500; letter-spacing:-0.01em;}
-  a{color:var(--sky-deep); text-decoration:underline; text-underline-offset:2px;}
-  a:hover{color:var(--ochre);}
-  .container{max-width:680px; margin:0 auto; padding:0 28px;}
-
-  .simple-nav{
-    padding:22px 28px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    border-bottom:1px solid rgba(34,37,43,0.08);
-  }
-  .simple-nav a.brand{
-    font-family:'Fraunces', serif;
-    font-size:1.05rem;
-    color:var(--ink);
-    text-decoration:none;
-  }
-  .simple-nav a.back{font-size:0.88rem; color:var(--ink-soft); text-decoration:none;}
-  .simple-nav a.back:hover{color:var(--ochre);}
-
-  main{padding:64px 0 90px;}
-  .eyebrow-mark{
-    display:inline-flex; align-items:center; gap:8px;
-    font-size:0.78rem; letter-spacing:0.18em; text-transform:uppercase;
-    color:var(--ochre); margin-bottom:18px; font-weight:600;
-  }
-  .eyebrow-mark::before{content:""; width:20px; height:1px; background:var(--ochre);}
-  h1{font-size:clamp(1.8rem,4vw,2.4rem); margin-bottom:30px;}
-  h2{font-size:1.15rem; margin:34px 0 12px;}
-  p{color:var(--ink-soft); margin-bottom:8px;}
-  .placeholder{
-    background:var(--paper-dim);
-    border-left:3px solid var(--ochre);
-    padding:16px 20px;
-    border-radius:4px;
-    font-size:0.92rem;
-    margin-top:24px;
-  }
-
-  footer{padding:40px 0 60px; text-align:center;}
-  footer p{font-size:0.85rem; color:var(--ink-soft); opacity:0.7;}
-  footer .footer-links{margin-top:10px; display:flex; justify-content:center; gap:18px; font-size:0.82rem;}
-  footer .footer-links a{color:var(--ink-soft); opacity:0.8; text-decoration:none;}
-  footer .footer-links a:hover{opacity:1; color:var(--ochre);}
-</style>
+<meta name="description" content="Impressum von zugerhimmel.ch">
+<link rel="canonical" href="https://zugerhimmel.ch/impressum.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZUGERHIMMEL">
+<meta property="og:title" content="Impressum – ZUGERHIMMEL">
+<meta property="og:description" content="Impressum von zugerhimmel.ch">
+<meta property="og:url" content="https://zugerhimmel.ch/impressum.html">
+<meta property="og:image" content="https://zugerhimmel.ch/assets/vorschau.jpg">
+<meta name="theme-color" content="#2B3A55">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="ZUGERHIMMEL – Anlässe" href="events-rss.xml">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="top">
+  <nav class="wrap" aria-label="Hauptmenü">
+    <a class="brand" href="index.html">ZUGERHIMMEL</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+    <ul id="menu">
+      <li><a href="fragen.html">Fragen</a></li>
+      <li><a href="veranstaltungen.html">Kalender</a></li>
+      <li><a href="vernetzen.html">Vernetzen</a></li>
+      <li><a href="unternehmer.html">Unternehmer</a></li>
+      <li><a href="index.html#ueber">Über uns</a></li>
+      <li><a href="index.html#kontakt">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="inhalt">
 
-<nav class="simple-nav">
-  <a class="brand" href="index.html">ZUGERHIMMEL</a>
-  <a class="back" href="index.html">← Zurück zur Startseite</a>
-</nav>
-
-<main>
-  <div class="container">
-    <div class="eyebrow-mark">Rechtliches</div>
-    <h1>Impressum</h1>
-
-    <h2>Verantwortlich für diese Website</h2>
-    <p>Steiner Digital Support</p>
-    <p>Michael Steiner</p>
-    <p>Wartstrasse 1c</p>
-    <p>6331 Hünenberg</p>
-    <p>Schweiz</p>
-    <p>ZUGERHIMMEL wird als privates Engagement einer Einzelperson geführt, ohne eigene Rechtsform (kein Verein, keine Firma). Der bisherige Trägerverein wurde aufgelöst; das Projekt wird seither in dieser Form privat und ehrenamtlich weitergeführt.</p>
-
-    <h2>Kontakt</h2>
-    <p>E-Mail: <a href="mailto:kontakt@zugerhimmel.ch">kontakt@zugerhimmel.ch</a></p>
-    <p>Telefon: <a href="tel:0792446172">0792446172</a></p>
-
-    <h2>Haftungshinweis</h2>
-    <p>Für die Inhalte externer Links, auf die diese Website verweist, wird keine Haftung übernommen. Für den Inhalt der verlinkten Seiten sind ausschliesslich deren Betreiber verantwortlich.</p>
-
-    <h2>Bildnachweise</h2>
-    <p>[Angaben zu Bildquellen, sofern nicht selbst erstellt]</p>
-
-    </div>
-  </div>
+<div class="wrap page"><div class="legal">
+  <h1>Impressum</h1>
+  <h2>Verantwortlich für diese Website</h2>
+  <address>Michael Steiner<br>Steiner Digital Support<br>Wartstrasse 1c<br>6331 Hünenberg<br>Schweiz</address>
+  <p style="margin-top:1em">ZUGERHIMMEL wird als privates Engagement einer Einzelperson geführt, ohne eigene Rechtsform. Der bisherige Trägerverein wurde aufgelöst; das Projekt wird seither privat und ehrenamtlich weitergeführt.</p>
+  <h2>Kontakt</h2>
+  <p>E-Mail: <a href="mailto:kontakt@zugerhimmel.ch">kontakt@zugerhimmel.ch</a><br>Telefon: <a href="tel:+41792446172">+41 79 244 61 72</a></p>
+  <h2>Anlässe und Links</h2>
+  <p>Die aufgeführten Anlässe werden von den jeweiligen Veranstaltern verantwortet. Massgebend sind deren Angaben.</p>
+  <p>Für die Inhalte externer Links wird keine Haftung übernommen. Verantwortlich sind ausschliesslich die Betreiber der verlinkten Seiten.</p>
+  <h2>Einträge von Unternehmen</h2>
+  <p>Betriebe, die sich auf der Seite «Unternehmer» vorstellen, leisten dafür einen Beitrag an den Betrieb der Website. Der Eintrag ist keine Empfehlung. Verantwortlich für ihre Angebote sind die Betriebe selbst.</p>
+  <h2>Bildnachweise</h2>
+  <p>Illustration auf der Startseite: für ZUGERHIMMEL erstellt. Flyer: jeweilige Veranstalter.</p>
+  <p>Schriften: Fraunces und Inter, SIL Open Font License.</p>
+</div></div>
 </main>
-
 <footer>
-  <p>zugerhimmel.ch · Raum für Glaube im Alltag</p>
-  <div class="footer-links">
-    <a href="impressum.html">Impressum</a>
-    <a href="datenschutz.html">Datenschutz</a>
+  <div class="wrap">
+    <div><a class="brand" href="index.html">ZUGERHIMMEL</a><p>Raum für Glaube im Alltag</p></div>
+    <ul>
+      <li><a href="mailto:kontakt@zugerhimmel.ch">kontakt@zugerhimmel.ch</a></li>
+      <li><a href="impressum.html">Impressum</a></li>
+      <li><a href="datenschutz.html">Datenschutz</a></li>
+    </ul>
   </div>
 </footer>
-
+<script src="js/main.js"></script>
 </body>
 </html>

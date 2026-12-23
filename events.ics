@@ -1,0 +1,324 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ZUGERHIMMEL//Anlaesse//DE
+X-WR-CALNAME:ZUGERHIMMEL
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:opensky-zug-20261228@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20261228T190000
+EXDATE;TZID=Europe/Zurich:20270111T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:OPENSKY-ZUG
+DESCRIPTION:Anbetung unter freiem Himmel\, bei jedem Wetter. Wer möchte\
+ , kommt ins Gespräch oder lässt für sich beten.
+LOCATION:Seeufer Zug\, gedeckte Promenade beim Springbrunnen
+URL:https://opensky-zug.ch/
+END:VEVENT
+BEGIN:VEVENT
+UID:aegeri-gebet-20270105@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270105T103000
+DTEND;TZID=Europe/Zurich:20270105T111500
+RRULE:FREQ=MONTHLY;BYDAY=1TU
+SUMMARY:Ägeri-Gebet
+DESCRIPTION:Offenes Gebet. Treffpunkt ist um 10.25 Uhr vor dem Schwestern
+ haus.
+LOCATION:Raum der Stille\, Ländli Oberägeri
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-20-dank-buss-bettag-20260920@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20260920T150000
+SUMMARY:Eidgenössischer Dank-\, Buss- und Bettag
+DESCRIPTION:Gemeinsames Danken\, Busse tun und Beten für unser Land.
+LOCATION:hinter dem Regierungsgebäude Zug
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresstart-viva-2027-20270103@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270103T100000
+DTEND;TZID=Europe/Zurich:20270103T113000
+SUMMARY:Gottesdienst zum Jahresstart
+DESCRIPTION:Gemeinsam ins neue Jahr starten.
+LOCATION:Viva Kirche Zug\, Beim Bahnhof 5\, Steinhausen
+URL:https://vivakirche-zug.ch/
+END:VEVENT
+BEGIN:VEVENT
+UID:neujahrsapero-2027-20270108@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270108T190000
+DTEND;TZID=Europe/Zurich:20270108T220000
+SUMMARY:Neujahrsapéro am See
+DESCRIPTION:Feuer\, Suppe\, eine Andacht und gute Gespräche zum Jahresbe
+ ginn.
+LOCATION:Brügli am Zugersee
+URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
+END:VEVENT
+BEGIN:VEVENT
+UID:allianz-27-gottesdienst-20270110@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270110T100000
+SUMMARY:Allianzgottesdienst
+DESCRIPTION:Mehrere Gemeinden eröffnen gemeinsam die Allianzgebetswoche.
+  Mit Programm für Primarschulkinder\, Kinderbetreuung und Apéro.
+LOCATION:Rigi Kirche\, Lettenstrasse 7\, Rotkreuz
+URL:https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebets
+ woche-27.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:allianz-27-outdoor-20270111@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270111T190000
+SUMMARY:Allianzgebetswoche: Anbetung am See
+DESCRIPTION:Singen und Beten im Freien. Bei schlechtem Wetter unter der g
+ edeckten Promenade.
+LOCATION:Seepromenade Zug\, beim Springbrunnen
+URL:https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebets
+ woche-27.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:allianz-27-gebet-1-20270112@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270112T070000
+SUMMARY:Allianzgebetswoche: Gebetstreffen
+DESCRIPTION:Christinnen und Christen aus verschiedenen Gemeinden beten ge
+ meinsam.
+LOCATION:Vorstadt 30\, Zug
+URL:https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebets
+ woche-27.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:allianz-27-gebet-2-20270113@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270113T090000
+SUMMARY:Allianzgebetswoche: Gebetstreffen
+DESCRIPTION:Christinnen und Christen aus verschiedenen Gemeinden beten ge
+ meinsam.
+LOCATION:Viva Kirche Zug\, Beim Bahnhof 5\, Steinhausen
+URL:https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebets
+ woche-27.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:allianz-27-gebet-3-20270113@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270113T193000
+SUMMARY:Allianzgebetswoche: Gebetstreffen
+DESCRIPTION:Christinnen und Christen aus verschiedenen Gemeinden beten ge
+ meinsam.
+LOCATION:Christlicher Treffpunkt Zug\, Zugerstrasse 64a\, Baar
+URL:https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebets
+ woche-27.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:allianz-27-gebet-4-20270114@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270114T193000
+SUMMARY:Allianzgebetswoche: Gebetstreffen
+DESCRIPTION:Christinnen und Christen aus verschiedenen Gemeinden beten ge
+ meinsam.
+LOCATION:Rigi Kirche\, Lettenstrasse 7\, Rotkreuz
+URL:https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebets
+ woche-27.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:allianz-27-gebet-5-20270114@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270114T194500
+SUMMARY:Allianzgebetswoche: Gebetstreffen
+DESCRIPTION:Christinnen und Christen aus verschiedenen Gemeinden beten ge
+ meinsam.
+LOCATION:FEG Ägeri\, Gewerbestrasse 1\, Unterägeri
+URL:https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebets
+ woche-27.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:allianz-27-gebet-6-20270115@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270115T193000
+SUMMARY:Allianzgebetswoche: Gebetstreffen
+DESCRIPTION:Christinnen und Christen aus verschiedenen Gemeinden beten ge
+ meinsam.
+LOCATION:Adventgemeinde\, Falkenweg 10\, Baar
+URL:https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebets
+ woche-27.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:feuerabend-2027-20270122@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270122T190000
+SUMMARY:Feuerabend für Männer
+DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
+ selber mit\, Getränke sind da. Unkostenbeitrag CHF 5.
+LOCATION:Weid 3\, Steinhausen
+URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
+END:VEVENT
+BEGIN:VEVENT
+UID:feuerabend-2027-20270226@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270226T190000
+SUMMARY:Feuerabend für Männer
+DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
+ selber mit\, Getränke sind da. Unkostenbeitrag CHF 5.
+LOCATION:Weid 3\, Steinhausen
+URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
+END:VEVENT
+BEGIN:VEVENT
+UID:feuerabend-2027-20270319@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270319T190000
+SUMMARY:Feuerabend für Männer
+DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
+ selber mit\, Getränke sind da. Unkostenbeitrag CHF 5.
+LOCATION:Weid 3\, Steinhausen
+URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
+END:VEVENT
+BEGIN:VEVENT
+UID:feuerabend-2027-20270409@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270409T190000
+SUMMARY:Feuerabend für Männer
+DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
+ selber mit\, Getränke sind da. Unkostenbeitrag CHF 5.
+LOCATION:Weid 3\, Steinhausen
+URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
+END:VEVENT
+BEGIN:VEVENT
+UID:feuerabend-2027-20270514@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270514T190000
+SUMMARY:Feuerabend für Männer
+DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
+ selber mit\, Getränke sind da. Unkostenbeitrag CHF 5.
+LOCATION:Weid 3\, Steinhausen
+URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
+END:VEVENT
+BEGIN:VEVENT
+UID:feuerabend-2027-20270618@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270618T190000
+SUMMARY:Feuerabend für Männer
+DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
+ selber mit\, Getränke sind da. Unkostenbeitrag CHF 5.
+LOCATION:Weid 3\, Steinhausen
+URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
+END:VEVENT
+BEGIN:VEVENT
+UID:feuerabend-2027-20270709@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270709T190000
+SUMMARY:Feuerabend für Männer
+DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
+ selber mit\, Getränke sind da. Unkostenbeitrag CHF 5.
+LOCATION:Weid 3\, Steinhausen
+URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
+END:VEVENT
+BEGIN:VEVENT
+UID:feuerabend-2027-20270820@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270820T190000
+SUMMARY:Feuerabend für Männer
+DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
+ selber mit\, Getränke sind da. Unkostenbeitrag CHF 5.
+LOCATION:Weid 3\, Steinhausen
+URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
+END:VEVENT
+BEGIN:VEVENT
+UID:feuerabend-2027-20270924@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20270924T190000
+SUMMARY:Feuerabend für Männer
+DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
+ selber mit\, Getränke sind da. Unkostenbeitrag CHF 5.
+LOCATION:Weid 3\, Steinhausen
+URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
+END:VEVENT
+BEGIN:VEVENT
+UID:feuerabend-2027-20271015@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20271015T190000
+SUMMARY:Feuerabend für Männer
+DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
+ selber mit\, Getränke sind da. Unkostenbeitrag CHF 5.
+LOCATION:Weid 3\, Steinhausen
+URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
+END:VEVENT
+BEGIN:VEVENT
+UID:feuerabend-2027-20271105@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20271105T190000
+SUMMARY:Feuerabend für Männer
+DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
+ selber mit\, Getränke sind da. Unkostenbeitrag CHF 5.
+LOCATION:Weid 3\, Steinhausen
+URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
+END:VEVENT
+BEGIN:VEVENT
+UID:feuerabend-2027-20271210@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;TZID=Europe/Zurich:20271210T190000
+SUMMARY:Feuerabend für Männer
+DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
+ selber mit\, Getränke sind da. Unkostenbeitrag CHF 5.
+LOCATION:Weid 3\, Steinhausen
+URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
+END:VEVENT
+BEGIN:VEVENT
+UID:schneeschuh-2027-20270213@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Schneeschuhwanderung mit Fondue
+DESCRIPTION:Mit Schneeschuhen unterwegs und danach Fondue im Freien. Mit 
+ Anmeldung.
+URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-fuer-andere-2027-20270319@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:Kirche für Andere
+DESCRIPTION:Konferenz mit Übertragung an über 60 Orte und Austausch vor
+  Ort. Am Sonntag folgt ein nationaler Gottesdienst.
+LOCATION:regionale Treffpunkte in der ganzen Schweiz
+URL:https://kirchefuerandere.ch/
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenwochenende-2027-20270827@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:Frauenwochenende: Ein Stück vom Glück
+DESCRIPTION:Zeit für dich und für Begegnungen\, organisiert von der Viv
+ a Kirche Zug.
+URL:https://www.vivakirche-zug.ch/2026/09/frauenwochenende-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:alphalive-baar-2027-20270901@zugerhimmel.ch
+DTSTAMP:20261222T230852Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Alphalive: Kursstart in Baar
+DESCRIPTION:Ein Kurs für alle\, die Fragen an das Leben und den Glauben 
+ haben: Essen\, kurzer Input\, offenes Gespräch. Der Start ist geplant\,
+  Details folgen bei der Pfarrei Baar.
+LOCATION:Baar
+URL:https://www.pfarrei-baar.ch/alphalive/
+END:VEVENT
+END:VCALENDAR

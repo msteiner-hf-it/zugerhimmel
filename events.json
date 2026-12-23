@@ -1,12 +1,230 @@
 [
   {
+    "id": "opensky-zug",
+    "title": "OPENSKY-ZUG",
+    "category": "Gebet",
+    "published": "2026-12-23",
+    "weekly": 1,
+    "time": "19.00 Uhr",
+    "place": "Seeufer Zug, gedeckte Promenade beim Springbrunnen",
+    "summary": "Anbetung unter freiem Himmel, bei jedem Wetter. Wer möchte, kommt ins Gespräch oder lässt für sich beten.",
+    "link": "https://opensky-zug.ch/",
+    "linkLabel": "Zu OPENSKY-ZUG",
+    "except": [
+      "2027-01-11"
+    ]
+  },
+  {
+    "id": "aegeri-gebet",
+    "title": "Ägeri-Gebet",
+    "category": "Gebet",
+    "published": "2026-12-23",
+    "monthly": {
+      "week": 1,
+      "day": 2
+    },
+    "time": "10.30–11.15 Uhr",
+    "place": "Raum der Stille, Ländli Oberägeri",
+    "summary": "Offenes Gebet. Treffpunkt ist um 10.25 Uhr vor dem Schwesternhaus."
+  },
+  {
     "id": "2026-09-20-dank-buss-bettag",
     "title": "Eidgenössischer Dank-, Buss- und Bettag",
-    "date": "2026-09-20T15:00:00+02:00",
-    "dateLabel": "20. September 2026 · 15.00 Uhr",
-    "summary": "Gemeinsames Danken, Busse tun und Beten für unser Land – im Kanton Zug hinter dem Regierungsgebäude Zug.",
-    "image": "assets/20260920_eidg_dank_buss_bettag.png",
-    "link": "assets/20260920_eidg_dank_buss_bettag.png",
-    "category": "Veranstaltungen"
+    "category": "Gebet",
+    "published": "2026-08-04",
+    "start": "2026-09-20",
+    "time": "15.00 Uhr",
+    "place": "hinter dem Regierungsgebäude Zug",
+    "summary": "Gemeinsames Danken, Busse tun und Beten für unser Land.",
+    "image": "assets/20260920_eidg_dank_buss_bettag.png"
+  },
+  {
+    "id": "jahresstart-viva-2027",
+    "title": "Gottesdienst zum Jahresstart",
+    "category": "Gottesdienst",
+    "published": "2026-12-23",
+    "start": "2027-01-03",
+    "time": "10.00–11.30 Uhr",
+    "place": "Viva Kirche Zug, Beim Bahnhof 5, Steinhausen",
+    "summary": "Gemeinsam ins neue Jahr starten.",
+    "link": "https://vivakirche-zug.ch/",
+    "linkLabel": "Zur Viva Kirche"
+  },
+  {
+    "id": "neujahrsapero-2027",
+    "title": "Neujahrsapéro am See",
+    "category": "Gemeinschaft",
+    "published": "2026-12-23",
+    "start": "2027-01-08",
+    "time": "19.00–22.00 Uhr",
+    "place": "Brügli am Zugersee",
+    "summary": "Feuer, Suppe, eine Andacht und gute Gespräche zum Jahresbeginn.",
+    "link": "https://www.4m-switzerland.ch/feuerabend/steinhausen/",
+    "linkLabel": "Details bei 4M"
+  },
+  {
+    "id": "allianz-27-gottesdienst",
+    "title": "Allianzgottesdienst",
+    "category": "Gottesdienst",
+    "published": "2026-12-23",
+    "start": "2027-01-10",
+    "time": "10.00 Uhr",
+    "place": "Rigi Kirche, Lettenstrasse 7, Rotkreuz",
+    "summary": "Mehrere Gemeinden eröffnen gemeinsam die Allianzgebetswoche. Mit Programm für Primarschulkinder, Kinderbetreuung und Apéro.",
+    "link": "https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf",
+    "linkLabel": "Flyer (PDF)"
+  },
+  {
+    "id": "allianz-27-outdoor",
+    "title": "Allianzgebetswoche: Anbetung am See",
+    "category": "Gebet",
+    "published": "2026-12-23",
+    "start": "2027-01-11",
+    "time": "19.00 Uhr",
+    "place": "Seepromenade Zug, beim Springbrunnen",
+    "summary": "Singen und Beten im Freien. Bei schlechtem Wetter unter der gedeckten Promenade.",
+    "link": "https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf",
+    "linkLabel": "Flyer (PDF)"
+  },
+  {
+    "id": "allianz-27-gebet-1",
+    "title": "Allianzgebetswoche: Gebetstreffen",
+    "category": "Gebet",
+    "published": "2026-12-23",
+    "start": "2027-01-12",
+    "time": "7.00 Uhr",
+    "place": "Vorstadt 30, Zug",
+    "summary": "Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.",
+    "link": "https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf",
+    "linkLabel": "Flyer (PDF)"
+  },
+  {
+    "id": "allianz-27-gebet-2",
+    "title": "Allianzgebetswoche: Gebetstreffen",
+    "category": "Gebet",
+    "published": "2026-12-23",
+    "start": "2027-01-13",
+    "time": "9.00 Uhr",
+    "place": "Viva Kirche Zug, Beim Bahnhof 5, Steinhausen",
+    "summary": "Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.",
+    "link": "https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf",
+    "linkLabel": "Flyer (PDF)"
+  },
+  {
+    "id": "allianz-27-gebet-3",
+    "title": "Allianzgebetswoche: Gebetstreffen",
+    "category": "Gebet",
+    "published": "2026-12-23",
+    "start": "2027-01-13",
+    "time": "19.30 Uhr",
+    "place": "Christlicher Treffpunkt Zug, Zugerstrasse 64a, Baar",
+    "summary": "Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.",
+    "link": "https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf",
+    "linkLabel": "Flyer (PDF)"
+  },
+  {
+    "id": "allianz-27-gebet-4",
+    "title": "Allianzgebetswoche: Gebetstreffen",
+    "category": "Gebet",
+    "published": "2026-12-23",
+    "start": "2027-01-14",
+    "time": "19.30 Uhr",
+    "place": "Rigi Kirche, Lettenstrasse 7, Rotkreuz",
+    "summary": "Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.",
+    "link": "https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf",
+    "linkLabel": "Flyer (PDF)"
+  },
+  {
+    "id": "allianz-27-gebet-5",
+    "title": "Allianzgebetswoche: Gebetstreffen",
+    "category": "Gebet",
+    "published": "2026-12-23",
+    "start": "2027-01-14",
+    "time": "19.45 Uhr",
+    "place": "FEG Ägeri, Gewerbestrasse 1, Unterägeri",
+    "summary": "Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.",
+    "link": "https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf",
+    "linkLabel": "Flyer (PDF)"
+  },
+  {
+    "id": "allianz-27-gebet-6",
+    "title": "Allianzgebetswoche: Gebetstreffen",
+    "category": "Gebet",
+    "published": "2026-12-23",
+    "start": "2027-01-15",
+    "time": "19.30 Uhr",
+    "place": "Adventgemeinde, Falkenweg 10, Baar",
+    "summary": "Christinnen und Christen aus verschiedenen Gemeinden beten gemeinsam.",
+    "link": "https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebetswoche-27.pdf",
+    "linkLabel": "Flyer (PDF)"
+  },
+  {
+    "id": "feuerabend-2027",
+    "title": "Feuerabend für Männer",
+    "category": "Männer",
+    "published": "2026-12-23",
+    "dates": [
+      "2027-01-22",
+      "2027-02-26",
+      "2027-03-19",
+      "2027-04-09",
+      "2027-05-14",
+      "2027-06-18",
+      "2027-07-09",
+      "2027-08-20",
+      "2027-09-24",
+      "2027-10-15",
+      "2027-11-05",
+      "2027-12-10"
+    ],
+    "time": "ab 19.00 Uhr",
+    "place": "Weid 3, Steinhausen",
+    "summary": "Feuer, Gemeinschaft, Tiefe. Essen und Grilladen bringst du selber mit, Getränke sind da. Unkostenbeitrag CHF 5.",
+    "link": "https://www.4m-switzerland.ch/feuerabend/steinhausen/",
+    "linkLabel": "Details bei 4M"
+  },
+  {
+    "id": "schneeschuh-2027",
+    "title": "Schneeschuhwanderung mit Fondue",
+    "category": "Männer",
+    "published": "2026-12-23",
+    "start": "2027-02-13",
+    "summary": "Mit Schneeschuhen unterwegs und danach Fondue im Freien. Mit Anmeldung.",
+    "link": "https://www.4m-switzerland.ch/feuerabend/steinhausen/",
+    "linkLabel": "Zur Anmeldung"
+  },
+  {
+    "id": "kirche-fuer-andere-2027",
+    "title": "Kirche für Andere",
+    "category": "Konferenz",
+    "published": "2026-12-23",
+    "start": "2027-03-19",
+    "end": "2027-03-21",
+    "place": "regionale Treffpunkte in der ganzen Schweiz",
+    "summary": "Konferenz mit Übertragung an über 60 Orte und Austausch vor Ort. Am Sonntag folgt ein nationaler Gottesdienst.",
+    "link": "https://kirchefuerandere.ch/",
+    "linkLabel": "Zur Konferenz"
+  },
+  {
+    "id": "frauenwochenende-2027",
+    "title": "Frauenwochenende: Ein Stück vom Glück",
+    "category": "Frauen",
+    "published": "2026-12-23",
+    "start": "2027-08-27",
+    "summary": "Zeit für dich und für Begegnungen, organisiert von der Viva Kirche Zug.",
+    "link": "https://www.vivakirche-zug.ch/2026/09/frauenwochenende-2027/",
+    "linkLabel": "Zum Wochenende",
+    "end": "2027-08-29"
+  },
+  {
+    "id": "alphalive-baar-2027",
+    "title": "Alphalive: Kursstart in Baar",
+    "category": "Kurs",
+    "published": "2026-12-23",
+    "start": "2027-09-01",
+    "place": "Baar",
+    "summary": "Ein Kurs für alle, die Fragen an das Leben und den Glauben haben: Essen, kurzer Input, offenes Gespräch. Der Start ist geplant, Details folgen bei der Pfarrei Baar.",
+    "link": "https://www.pfarrei-baar.ch/alphalive/",
+    "linkLabel": "Zur Pfarrei Baar"
   }
 ]
