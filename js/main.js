@@ -178,6 +178,8 @@ document.addEventListener('click', e => {
 // ---------- Formulare ----------
 // Dankesseite auf derselben Adresse, egal ob Vorschau oder zugerhimmel.ch
 document.querySelectorAll('input[name=_next]').forEach(i => { i.value = new URL('danke.html', location.href).href; });
+// Adresse der Seite mitschicken, falls der Browser sie nicht selbst übermittelt
+document.querySelectorAll('input[name=_url]').forEach(i => { i.value = location.origin + location.pathname; });
 
 // Links wählen im Kontaktformular das passende Anliegen vor
 const contact = document.getElementById('kontakt');
