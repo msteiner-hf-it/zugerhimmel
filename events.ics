@@ -20,7 +20,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:opensky-zug-20261228@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20261228T190000
 EXDATE;TZID=Europe/Zurich:20270111T190000
 RRULE:FREQ=WEEKLY;BYDAY=MO
@@ -33,7 +33,7 @@ URL:https://opensky-zug.ch/
 END:VEVENT
 BEGIN:VEVENT
 UID:aegeri-gebet-20270105@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270105T103000
 DTEND;TZID=Europe/Zurich:20270105T111500
 RRULE:FREQ=MONTHLY;BYDAY=1TU
@@ -44,7 +44,7 @@ LOCATION:Raum der Stille\, Ländli Oberägeri
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-09-20-dank-buss-bettag-20260920@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20260920T150000
 SUMMARY:Eidgenössischer Dank-\, Buss- und Bettag
 DESCRIPTION:Gemeinsames Danken\, Busse tun und Beten für unser Land.
@@ -52,7 +52,7 @@ LOCATION:hinter dem Regierungsgebäude Zug
 END:VEVENT
 BEGIN:VEVENT
 UID:jahresstart-viva-2027-20270103@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270103T100000
 DTEND;TZID=Europe/Zurich:20270103T113000
 SUMMARY:Gottesdienst zum Jahresstart
@@ -63,7 +63,7 @@ URL:https://vivakirche-zug.ch/
 END:VEVENT
 BEGIN:VEVENT
 UID:neujahrsapero-2027-20270108@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270108T190000
 DTEND;TZID=Europe/Zurich:20270108T220000
 SUMMARY:Neujahrsapéro am See
@@ -74,7 +74,7 @@ URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
 END:VEVENT
 BEGIN:VEVENT
 UID:allianz-27-gottesdienst-20270110@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270110T100000
 SUMMARY:Allianzgottesdienst
 DESCRIPTION:Mehrere Gemeinden eröffnen gemeinsam die Allianzgebetswoche.
@@ -86,7 +86,7 @@ URL:https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebets
 END:VEVENT
 BEGIN:VEVENT
 UID:allianz-27-outdoor-20270111@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270111T190000
 SUMMARY:Allianzgebetswoche: Anbetung am See
 DESCRIPTION:Singen und Beten im Freien. Bei schlechtem Wetter unter der g
@@ -97,7 +97,7 @@ URL:https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebets
 END:VEVENT
 BEGIN:VEVENT
 UID:allianz-27-gebet-1-20270112@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270112T070000
 SUMMARY:Allianzgebetswoche: Gebetstreffen
 DESCRIPTION:Christinnen und Christen aus verschiedenen Gemeinden beten ge
@@ -108,7 +108,7 @@ URL:https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebets
 END:VEVENT
 BEGIN:VEVENT
 UID:allianz-27-gebet-2-20270113@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270113T090000
 SUMMARY:Allianzgebetswoche: Gebetstreffen
 DESCRIPTION:Christinnen und Christen aus verschiedenen Gemeinden beten ge
@@ -119,7 +119,7 @@ URL:https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebets
 END:VEVENT
 BEGIN:VEVENT
 UID:allianz-27-gebet-3-20270113@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270113T193000
 SUMMARY:Allianzgebetswoche: Gebetstreffen
 DESCRIPTION:Christinnen und Christen aus verschiedenen Gemeinden beten ge
@@ -130,7 +130,7 @@ URL:https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebets
 END:VEVENT
 BEGIN:VEVENT
 UID:allianz-27-gebet-4-20270114@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270114T193000
 SUMMARY:Allianzgebetswoche: Gebetstreffen
 DESCRIPTION:Christinnen und Christen aus verschiedenen Gemeinden beten ge
@@ -141,7 +141,7 @@ URL:https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebets
 END:VEVENT
 BEGIN:VEVENT
 UID:allianz-27-gebet-5-20270114@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270114T194500
 SUMMARY:Allianzgebetswoche: Gebetstreffen
 DESCRIPTION:Christinnen und Christen aus verschiedenen Gemeinden beten ge
@@ -152,7 +152,7 @@ URL:https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebets
 END:VEVENT
 BEGIN:VEVENT
 UID:allianz-27-gebet-6-20270115@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270115T193000
 SUMMARY:Allianzgebetswoche: Gebetstreffen
 DESCRIPTION:Christinnen und Christen aus verschiedenen Gemeinden beten ge
@@ -163,7 +163,7 @@ URL:https://allianz-zug.ch/wp-content/uploads/2026/10/Flyer-Allianzgebets
 END:VEVENT
 BEGIN:VEVENT
 UID:feuerabend-2027-20270122@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270122T190000
 SUMMARY:Feuerabend für Männer
 DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
@@ -174,7 +174,7 @@ URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
 END:VEVENT
 BEGIN:VEVENT
 UID:feuerabend-2027-20270226@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270226T190000
 SUMMARY:Feuerabend für Männer
 DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
@@ -185,7 +185,7 @@ URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
 END:VEVENT
 BEGIN:VEVENT
 UID:feuerabend-2027-20270319@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270319T190000
 SUMMARY:Feuerabend für Männer
 DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
@@ -196,7 +196,7 @@ URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
 END:VEVENT
 BEGIN:VEVENT
 UID:feuerabend-2027-20270409@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270409T190000
 SUMMARY:Feuerabend für Männer
 DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
@@ -207,7 +207,7 @@ URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
 END:VEVENT
 BEGIN:VEVENT
 UID:feuerabend-2027-20270514@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270514T190000
 SUMMARY:Feuerabend für Männer
 DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
@@ -218,7 +218,7 @@ URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
 END:VEVENT
 BEGIN:VEVENT
 UID:feuerabend-2027-20270618@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270618T190000
 SUMMARY:Feuerabend für Männer
 DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
@@ -229,7 +229,7 @@ URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
 END:VEVENT
 BEGIN:VEVENT
 UID:feuerabend-2027-20270709@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270709T190000
 SUMMARY:Feuerabend für Männer
 DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
@@ -240,7 +240,7 @@ URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
 END:VEVENT
 BEGIN:VEVENT
 UID:feuerabend-2027-20270820@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270820T190000
 SUMMARY:Feuerabend für Männer
 DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
@@ -251,7 +251,7 @@ URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
 END:VEVENT
 BEGIN:VEVENT
 UID:feuerabend-2027-20270924@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270924T190000
 SUMMARY:Feuerabend für Männer
 DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
@@ -262,7 +262,7 @@ URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
 END:VEVENT
 BEGIN:VEVENT
 UID:feuerabend-2027-20271015@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20271015T190000
 SUMMARY:Feuerabend für Männer
 DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
@@ -273,7 +273,7 @@ URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
 END:VEVENT
 BEGIN:VEVENT
 UID:feuerabend-2027-20271105@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20271105T190000
 SUMMARY:Feuerabend für Männer
 DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
@@ -284,7 +284,7 @@ URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
 END:VEVENT
 BEGIN:VEVENT
 UID:feuerabend-2027-20271210@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20271210T190000
 SUMMARY:Feuerabend für Männer
 DESCRIPTION:Feuer\, Gemeinschaft\, Tiefe. Essen und Grilladen bringst du 
@@ -295,7 +295,7 @@ URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
 END:VEVENT
 BEGIN:VEVENT
 UID:schneeschuh-2027-20270213@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Schneeschuhwanderung mit Fondue
@@ -305,7 +305,7 @@ URL:https://www.4m-switzerland.ch/feuerabend/steinhausen/
 END:VEVENT
 BEGIN:VEVENT
 UID:entdecke-gott-2027-20270302@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270302T190000
 DTEND;TZID=Europe/Zurich:20270302T203000
 SUMMARY:Glaubenskurs «Entdecke Gott»
@@ -316,7 +316,7 @@ URL:https://icf.church/zug/de/entdeckegott/
 END:VEVENT
 BEGIN:VEVENT
 UID:entdecke-gott-2027-20270309@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270309T190000
 DTEND;TZID=Europe/Zurich:20270309T203000
 SUMMARY:Glaubenskurs «Entdecke Gott»
@@ -327,7 +327,7 @@ URL:https://icf.church/zug/de/entdeckegott/
 END:VEVENT
 BEGIN:VEVENT
 UID:entdecke-gott-2027-20270316@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270316T190000
 DTEND;TZID=Europe/Zurich:20270316T203000
 SUMMARY:Glaubenskurs «Entdecke Gott»
@@ -338,7 +338,7 @@ URL:https://icf.church/zug/de/entdeckegott/
 END:VEVENT
 BEGIN:VEVENT
 UID:entdecke-gott-2027-20270323@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270323T190000
 DTEND;TZID=Europe/Zurich:20270323T203000
 SUMMARY:Glaubenskurs «Entdecke Gott»
@@ -349,7 +349,7 @@ URL:https://icf.church/zug/de/entdeckegott/
 END:VEVENT
 BEGIN:VEVENT
 UID:entdecke-gott-2027-20270330@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270330T190000
 DTEND;TZID=Europe/Zurich:20270330T203000
 SUMMARY:Glaubenskurs «Entdecke Gott»
@@ -360,7 +360,7 @@ URL:https://icf.church/zug/de/entdeckegott/
 END:VEVENT
 BEGIN:VEVENT
 UID:entdecke-gott-2027-20270406@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270406T190000
 DTEND;TZID=Europe/Zurich:20270406T203000
 SUMMARY:Glaubenskurs «Entdecke Gott»
@@ -371,7 +371,7 @@ URL:https://icf.church/zug/de/entdeckegott/
 END:VEVENT
 BEGIN:VEVENT
 UID:entdecke-gott-2027-20270413@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270413T190000
 DTEND;TZID=Europe/Zurich:20270413T203000
 SUMMARY:Glaubenskurs «Entdecke Gott»
@@ -382,7 +382,7 @@ URL:https://icf.church/zug/de/entdeckegott/
 END:VEVENT
 BEGIN:VEVENT
 UID:entdecke-gott-2027-20270420@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270420T190000
 DTEND;TZID=Europe/Zurich:20270420T203000
 SUMMARY:Glaubenskurs «Entdecke Gott»
@@ -393,7 +393,7 @@ URL:https://icf.church/zug/de/entdeckegott/
 END:VEVENT
 BEGIN:VEVENT
 UID:entdecke-gott-2027-20270427@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270427T190000
 DTEND;TZID=Europe/Zurich:20270427T203000
 SUMMARY:Glaubenskurs «Entdecke Gott»
@@ -404,7 +404,7 @@ URL:https://icf.church/zug/de/entdeckegott/
 END:VEVENT
 BEGIN:VEVENT
 UID:entdecke-gott-2027-20270504@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;TZID=Europe/Zurich:20270504T190000
 DTEND;TZID=Europe/Zurich:20270504T203000
 SUMMARY:Glaubenskurs «Entdecke Gott»
@@ -415,7 +415,7 @@ URL:https://icf.church/zug/de/entdeckegott/
 END:VEVENT
 BEGIN:VEVENT
 UID:kirche-fuer-andere-2027-20270319@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270322
 SUMMARY:Kirche für Andere
@@ -427,7 +427,7 @@ URL:https://kirchefuerandere.ch/
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenwochenende-2027-20270827@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270830
 SUMMARY:Frauenwochenende: Ein Stück vom Glück
@@ -437,7 +437,7 @@ URL:https://www.vivakirche-zug.ch/2026/09/frauenwochenende-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:alphalive-baar-2027-20270901@zugerhimmel.ch
-DTSTAMP:20261223T023122Z
+DTSTAMP:20261223T031144Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Glaubenskurs «Alphalive»
