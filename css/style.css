@@ -212,3 +212,6 @@ footer a:hover{color:var(--ochre-soft)}
 .me img{width:100%;height:auto;display:block}
 .me blockquote{font-size:clamp(1.45rem,2.6vw,2.1rem)}
 @media(max-width:760px){.me .wrap{grid-template-columns:minmax(0,1fr)}.me img{max-width:340px}}
+.ask{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px clamp(28px,5vw,72px);align-items:center}
+.ask img{width:100%;height:auto;display:block}
+@media(max-width:760px){.ask{grid-template-columns:minmax(0,1fr)}.ask img{max-width:320px}}
